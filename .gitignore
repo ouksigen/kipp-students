@@ -7,3 +7,4 @@ Thumbs.db
 
 /.paper-preview/
 /docs/.tmp/
+.~lock.*#
