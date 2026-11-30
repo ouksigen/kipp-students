@@ -18,13 +18,13 @@ Lembar kerja ini dirancang untuk melatih peran Anda sebagai **Fasilitator** atau
 ---
 
 ## IDENTITAS KELOMPOK
-*   **Kasus/Isu Komunitas:** __________________________________________________
+*   **Kasus/Isu Komunitas:** Ideasi Sumber Pemasukan Baru GCORP (Divisi Bisnis UKM GAMAIS ITB) untuk Pasar Luar Kampus melalui Pembuatan Konten Motion Graphic Promosi Produk Digital Berbantuan AI (17 November 2026)
 *   **Nama Anggota Kelompok (Peran):**
-    1.  ___________________________________ (Fasilitator)
-    2.  ___________________________________ (Peran Pemangku Kepentingan A: ______________)
-    3.  ___________________________________ (Peran Pemangku Kepentingan B: ______________)
-    4.  ___________________________________ (Peran Pemangku Kepentingan C: ______________)
-    5.  ___________________________________ (Peran Pemangku Kepentingan D: ______________)
+    1.  Saya (Fasilitator & Staf Desain/Kreatif GCORP)
+    2.  Ketua Divisi Bisnis GCORP (Peran Pemangku Kepentingan A: Pengarah Strategi Ekspansi Pasar)
+    3.  Anggota Rapat A (Peran Pemangku Kepentingan B: Pengusul Ide Konten Promosi Produk Digital)
+    4.  Anggota Rapat B (Peran Pemangku Kepentingan C: Peserta Ideasi Tanpa Ide Alternatif / Pendukung Publikasi)
+    5.  Anggota Rapat C (Peran Pemangku Kepentingan D: Peserta Ideasi Tanpa Ide Alternatif / Pencatat Data Konversi)
 
 ---
 
@@ -33,10 +33,10 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 
 | Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A:**<br>*(Contoh: Warga Lansia)* | *"Taman harus ditutup total setelah jam 9 malam!"* | Taman menjadi tempat berkumpul anak muda hingga pukul 11 malam. | *"Anak muda zaman sekarang tidak punya sopan santun dan merusak ketertiban."* | Ketenangan istirahat, kesehatan fisik, rasa aman di hari tua. |
-| **Pihak B:**<br>*(Contoh: Remaja/Anak Muda)* | *"Jangan batasi jam taman, kami butuh ruang berkumpul!"* | Tidak ada ruang publik alternatif selain taman tersebut yang gratis. | *"Orang tua terlalu kaku dan selalu mencurigai aktivitas anak muda."* | Ruang ekspresi diri, koneksi sosial, kebebasan berekreasi. |
-| **Pihak C:**<br>*(Contoh: Pedagang Kecil)* | *"Kami bebas berjualan kapan saja di area dalam taman."* | Pendapatan harian dari pengunjung taman menyokong kebutuhan pokok keluarga. | *"Jika dilarang, mereka ingin mematikan mata pencaharian rakyat kecil."* | Kelangsungan hidup ekonomi keluarga, kemandirian finansial. |
-| **Pihak D:**<br>*(Contoh: Pengelola Taman)* | *"Kami tidak bertanggung jawab atas ketertiban malam hari."* | Anggaran pemeliharaan terbatas, tidak ada petugas keamanan malam. | *"Warga terlalu banyak menuntut tanpa mau berkontribusi menjaga taman."* | Efisiensi operasional, kepatuhan aturan, keterbatasan sumber daya. |
+| **Pihak A:**<br>*(Ketua Divisi Bisnis GCORP)* | *"Kita harus menemukan ide pemasukan baru selain merchandise yang menyasar pasar luar kampus!"* | Pemasukan GCORP selama ini hanya bertumpu pada penjualan *merchandise* di dalam kampus. | *"Jika tidak segera membuka pasar luar kampus, pertumbuhan kas divisi bisnis akan terbatas."* | Kemandirian finansial organisasi, pertumbuhan unit usaha, dan perluasan jangkauan karya. |
+| **Pihak B:**<br>*(Anggota Rapat A / Pengusul Ide)* | *"Kita buat konten promosi produk digital milik GCORP untuk menargetkan audiens luar kampus!"* | GCORP sudah memiliki produk digital yang siap dipasarkan tanpa ongkos kirim fisik, tetapi belum dipromosikan rutin lewat konten. | *"Konten media sosial adalah cara paling relevan untuk memperkenalkan produk digital kita ke luar kampus."* | Inovasi pemasaran, pemanfaatan aset digital yang ada, dan efektivitas promosi. |
+| **Pihak C:**<br>*(Saya / Staf Desain & Kreatif)* | *"Eksekusi kontennya dalam bentuk motion graphic dengan bantuan AI agar produksinya cepat!"* | Pembuatan video animasi manual membutuhkan waktu lama, sementara alat AI dapat mempercepat pembuatan aset *motion graphic*. | *"Dengan bantuan AI, tim kreatif bisa menghasilkan konten promosi menarik tanpa membebani jadwal kuliah."* | Efisiensi waktu produksi, kualitas visual konten, dan keberlanjutan kerja tim kreatif. |
+| **Pihak D:**<br>*(Anggota Rapat B & C / Peserta Ideasi Lain)* | Belum memiliki usulan ide alternatif di awal rapat sehingga cenderung diam menunggu arah keputusan. | Tidak memiliki ide lain di luar usulan konten produk digital; tidak ada penolakan terhadap ide tersebut. | *"Membuat konten video rutin dari nol terdengar memakan waktu, dan kami belum punya ide lain untuk diusulkan."* | Kejelasan pembagian tugas, beban kerja yang wajar, dan rasa yakin sebelum menyepakati rencana. |
 
 ---
 
@@ -44,16 +44,14 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 "Bingkai Serangan" (*Attack Frame*) biasanya berpusat pada menyalahkan orang lain atau memaksakan satu posisi sepihak. Tugas Anda sebagai komunikator adalah melakukan **Reframing** untuk mengubahnya menjadi "Bingkai Masalah Bersama" (*Collaborative Frame*) yang netral dan dapat dipecahkan bersama tanpa mengorbankan martabat pihak mana pun.
 
 ### **Latihan Reframing Mandiri:**
-1.  **Bingkai Serangan Awal:** *"Pedagang kaki lima liar itu mengotori lingkungan taman dan membuat lansia tidak nyaman!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
-2.  **Bingkai Serangan Awal:** *"Anak-anak muda berisik itu merusak fasilitas taman dan mengganggu jam tidur malam!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
+1.  **Bingkai Serangan Awal:** *"Anggota rapat yang lain pasif dan tidak menyumbang ide apa pun sehingga rapat ideasi jadi lambat!"*
+    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menjembatani anggota yang belum memiliki ide agar tetap merasa nyaman menyampaikan pertimbangan teknis dan ikut berperan dalam mengeksekusi ide yang sudah muncul?"*
+2.  **Bingkai Serangan Awal:** *"Ide membuat konten promosi produk digital untuk pasar luar kampus terlalu berat dan memakan waktu lama untuk dikerjakan!"*
+    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa memproduksi konten promosi produk digital yang menarik bagi audiens luar kampus dengan waktu kerja yang efisien dan biaya minimal?"*
 
 ### **Draf Bingkai Masalah Bersama Kelompok Anda:**
 Sempurnakan kalimat masalah bersama yang akan didebatkan dalam sesi deliberasi kelompok Anda:
-> *"Bagaimana kita bisa..."*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> *"Bagaimana kita bisa memperluas jangkauan pemasukan GCORP ke pasar luar kampus melalui pembuatan konten promosi produk digital yang efisien waktu dan hemat biaya menggunakan format motion graphic berbantuan AI, sekaligus memastikan seluruh anggota rapat memiliki peran yang jelas dan terukur?"*
 
 ---
 
@@ -67,11 +65,10 @@ Fasilitator memiliki tanggung jawab mutlak untuk menjaga keadilan proses komunik
     *   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?”*
 
 ### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
-*   *Siapa pemangku kepentingan yang paling dominan di awal?* ___________________________________
-*   *Siapa pemangku kepentingan yang paling pasif/diam?* _______________________________________
+*   *Siapa pemangku kepentingan yang paling dominan di awal?* Ketua Divisi Bisnis dan Anggota Rapat A yang mengajukan ide pembuatan konten promosi produk digital untuk pasar luar kampus.
+*   *Siapa pemangku kepentingan yang paling pasif/diam?* Anggota Rapat B, Anggota Rapat C, dan peserta rapat lainnya yang belum memiliki ide alternatif selama sesi *brainstorming*.
 *   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+    Saya tidak langsung mengetok palu hanya karena tidak ada yang menolak, melainkan menyapa peserta yang diam untuk menanyakan apakah ada kendala waktu atau teknis jika ide konten tersebut dijalankan. Dari pertanyaan tersebut terungkap bahwa mereka setuju sepenuhnya dan hanya membutuhkan format produksi yang cepat, sehingga usulan pembuatan *motion graphic* dengan bantuan AI langsung disepakati bersama.
 
 ---
 
@@ -81,26 +78,26 @@ Ketika para pemangku kepentingan memiliki kekhawatiran dan prediksi risiko yang 
 ### **Formulir Desain Kesepakatan Pilot Komunitas:**
 
 1.  **Nama Program Uji Coba (Pilot):**
-    __________________________________________________________________________________________
+    Uji Coba Produksi Konten *Motion Graphic* Promosi Produk Digital GCORP Berbantuan AI untuk Pasar Luar Kampus
 2.  **Durasi Eksperimen (Maksimal 2-4 minggu):**
-    *   Tanggal Mulai: _______________ s/d Tanggal Selesai: _______________
+    *   Tanggal Mulai: 18 November 2026 s/d Tanggal Selesai: 1 Desember 2026 (14 Hari)
 3.  **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
     *   **Siapa** melakukan **Apa**, **Kapan**, dan apa **Definisi Selesai**-nya?
     
 | Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **Pihak A:** | | | |
-| **Pihak B:** | | | |
-| **Pihak C:** | | | |
-| **Pihak D:** | | | |
+| **Pihak A (Ketua Divisi Bisnis):** | Mengoordinasikan jadwal publikasi lintas kanal media sosial GCORP dan memimpin rapat evaluasi hasil uji coba. | 18 November – 2 Desember 2026 | Jadwal unggah 3 konten *motion graphic* terkoordinasi dan rapat evaluasi terlaksana pada 2 Desember 2026 pukul 19.30 WIB. |
+| **Pihak B (Anggota Rapat A / Pengusul Ide):** | Menyusun naskah ringkas manfaat produk digital, rincian harga, dan tautan pembelian untuk materi konten serta takarir (*caption*). | 18 November – 20 November 2026 | Dokumen teks informasi 3 produk digital selesai dan diserahkan kepada tim desain sebelum produksi dimulai. |
+| **Pihak C (Saya / Staf Desain & Kreatif):** | Memproduksi 3 konten *motion graphic* promosi produk digital dengan bantuan AI (aset visual dan animasi dasar) serta melakukan penyuntingan akhir manual. | 18 November – 1 Desember 2026 (1 konten tiap 4 hari) | 3 video *motion graphic* berdurasi 30–60 detik selesai dirender, lolos pemeriksaan akurasi informasi, dan terunggah. |
+| **Pihak D (Anggota Rapat B & C / Tim Publikasi & Data):** | Membagikan konten ke kanal audiens luar kampus dan mencatat jumlah jangkauan, klik tautan, pertanyaan pembeli (*leads*), serta transaksi produk digital. | 18 November – 1 Desember 2026 | Laporan rekap angka jangkauan, jumlah *leads*, dan transaksi produk digital siap dipaparkan pada 2 Desember 2026. |
 
 4.  **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
     *   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
-        ______________________________________________________________________________________
+        Kesalahan informasi produk atau ketidaksesuaian visual akibat penggunaan AI tanpa pengecekan manual, serta pemborosan anggaran jika menggunakan alat AI berbayar.
     *   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-        ______________________________________________________________________________________
+        Penggunaan AI dibatasi hanya pada perangkat gratis (anggaran Rp0) dan setiap hasil *motion graphic* wajib diperiksa secara manual oleh saya dan Ketua Divisi sebelum diunggah. Jika dalam 14 hari jumlah interaksi luar kampus kurang dari 15 klik tautan/prospek atau 3 transaksi produk digital, gaya penyampaian konten akan dievaluasi ulang pada rapat berikutnya.
 5.  **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-    *   Hari/Tanggal: _______________________ Waktu & Tempat: _______________________
+    *   Hari/Tanggal: Rabu, 2 Desember 2026 Waktu & Tempat: Pukul 19.30–20.30 WIB, Ruang Rapat Rutin GCORP (UKM GAMAIS ITB)
 
 ---
 
@@ -109,21 +106,21 @@ Keberhasilan pengelolaan komunitas diukur dari dua jalur secara seimbang. Isilah
 
 ### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
 Apakah kesepakatan pilot yang dirancang realistis, terukur, adil, dan mampu mengatasi akar masalah bersama?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+*   [x] **Skor: 5 / 5**
+*   *Justifikasi Bukti:* Kesepakatan mengubah rapat ideasi yang sempat hening menjadi rencana aksi terukur berupa produksi 3 konten *motion graphic* promosi produk digital berbantuan AI selama 14 hari (18 November–1 Desember 2026) dengan pembagian tugas penyusunan materi, produksi, publikasi, dan evaluasi pada 2 Desember 2026.
 
 ### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
 Apakah selama proses negosiasi, rasa hormat, kenyamanan emosional, kebebasan memilih, dan martabat batin masing-masing pihak tetap terjaga dengan utuh? Apakah mereka siap bekerja sama kembali di masa depan?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+*   [x] **Skor: 5 / 5**
+*   *Justifikasi Bukti:* Anggota rapat yang tidak memiliki ide alternatif tidak disudutkan atau dianggap pasif; mereka diajak berdialog mengenai pertimbangan teknis hingga seluruh 10 peserta rapat menyepakati solusi *motion graphic* berbantuan AI secara sukarela dan antusias.
 
 ---
 
 ### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
 *Petunjuk: Jika Anda menggunakan bantuan AI (seperti chatbot) dalam menyusun kalimat reframing, menganalisis peran, atau menyusun draf kesepakatan ini, deklarasikan secara jujur di bawah ini.*
 
-*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya / Tidak]**
+*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya]**
 *   *Jika Ya, apa peran AI dalam membantu kelompok Anda? (Contoh: Menyarankan alternatif kalimat reframing kolaboratif)*
-    __________________________________________________________________________________________
+    AI (Gemini) digunakan untuk membantu menyusun dokumen lembar kerja.
 *   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
-    __________________________________________________________________________________________
+    AI sempat menuliskan skenario adanya perdebatan penolakan antara tim operasional lama dan tim kreatif. Saran tersebut ditolak karena dalam kejadian nyata tanggal 17 November 2026 tidak ada penolakan; rapat berjalan sebagai sesi ideasi yang akhirnya menyepakati pembuatan konten *motion graphic* berbantuan AI karena anggota lain belum memiliki ide alternatif.

@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -22,4 +22,107 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Stakeholder dan multi-state map
+
+Pada rapat daring (*meet online*) tugas kelompok mata kuliah Astrowisata tanggal 27 November 2026 pukul 20.00–21.05 WIB, enam dari sebelas anggota kelompok hadir untuk menetapkan satu lokasi final yang akan dianalisis potensi wisata astronominya, sementara lima anggota lainnya berhalangan hadir.
+
+| Person | Position | Interest / Constraint | Authority | State (TAIDA) |
+|---|---|---|---|---|
+| **Saya (Fasilitator & Anggota 1)** | Mengusulkan penetapan sementara pada lokasi Karimunjawa dengan syarat konfirmasi lima anggota yang absen | Menjaga kelancaran tenggat penyusunan laporan kelompok sekaligus memastikan seluruh sebelas anggota memiliki hak suara yang sah | Memandu jalannya diskusi dan merangkum kesepakatan, tetapi tidak berwenang memutus sepihak tanpa persetujuan lima anggota yang absen | **Action** |
+| **Anggota 2 & Anggota 3 (Hadir)** | "Langsung tetapkan Karimunjawa malam ini supaya kita bisa langsung membagi 11 bagian tugas analisis." | Efisiensi waktu pengerjaan laporan karena jadwal kuliah minggu depan padat | Memiliki masing-masing satu hak suara setara (total 2 dari 11 suara) dalam penentuan lokasi kelompok | **Desire** |
+| **Anggota 4 & Anggota 5 (Hadir)** | "Setuju Karimunjawa karena data polusi cahayanya rendah, asal pembagian beban pencarian datanya merata untuk 11 orang." | Kepastian ketersediaan data sekunder (peta *Bortle scale*, cuaca, dan aksesibilitas) karena kelompok tidak melakukan survei lapangan langsung | Memiliki masing-masing satu hak suara setara dan memegang tanggung jawab penyusunan data teknis astronomi | **Interest** |
+| **Anggota 6 (Hadir)** | "Karimunjawa bagus, tetapi hampir separuh tim (5 orang) tidak hadir; saya khawatir mereka keberatan kalau diputuskan final malam ini." | Menjaga keadilan partisipasi tim dan mencegah potensi penolakan tugas dari lima anggota yang absen | Memiliki satu hak suara setara dan membantu menghubungi sebagian anggota yang tidak hadir | **Attention** |
+| **Anggota 7–11 (5 Anggota tidak hadir di rapat)** | Belum menyampaikan posisi karena tidak bergabung dalam rapat daring | Keterbatasan waktu pada malam rapat; tetap menanggung beban kerja yang sama dalam penyusunan laporan akhir | Memiliki lima hak suara sah (45,5% dari total suara kelompok) yang wajib dihargai sebelum pengesahan final | **Target** |
+
+**Common ground:** Seluruh enam anggota yang hadir sepakat bahwa lokasi yang dipilih harus memiliki tingkat polusi cahaya rendah, data pendukung yang dapat diakses secara daring, serta disetujui secara adil oleh kesebelas anggota kelompok sebelum pembagian tugas penulisan dimulai.
+
+## Options, agreement, dan dissent
+
+1. **Menetapkan Karimunjawa sebagai keputusan final malam itu juga tanpa menunggu Anggota 7–11:** Proses penentuan selesai dalam 65 menit dan pembagian tugas untuk 11 orang bisa langsung dilakukan, tetapi berisiko tinggi memicu konflik atau kepatuhan semu karena 5 dari 11 anggota (hampir separuh kelompok) tidak dilibatkan.
+2. **Menunda seluruh pembahasan lokasi hingga kesebelas anggota berkumpul di rapat berikutnya:** Menjamin kehadiran penuh saat pengambilan keputusan, tetapi menghambat progres pengerjaan tugas kelompok karena menyatukan jadwal 11 orang dalam tiga hari ke depan sangat sulit dilakukan.
+3. **Menetapkan Karimunjawa sebagai opsi kandidat utama hasil musyawarah enam anggota hadir, lalu membuka masa konfirmasi tertulis selama 24 jam di grup bagi lima anggota yang absen sebelum pengesahan final:** Menghargai waktu enam anggota yang sudah berdiskusi, melindungi hak suara lima anggota yang absen, dan memberikan tenggat pengesahan yang terukur.
+
+Keenam anggota yang hadir menyepakati **Opsi 3**.
+
+**Specific disagreement (dissent) yang dicatat:**
+- **Anggota 2 dan Anggota 3** mencatat keberatan apabila masa tunggu konfirmasi melebihi 24 jam karena akan memangkas waktu penyusunan bab analisis cuaca dan aksesibilitas. Catatan keberatan ini diakomodasi dengan menetapkan batas akhir konfirmasi secara tegas pada 28 November 2026 pukul 20.00 WIB.
+
+## Konteks performance
+
+**Tanggal dan setting:** 27 November 2026 pukul 20.00–21.05 WIB, pertemuan daring (*online meeting*) kelompok tugas mata kuliah Astrowisata.
+
+**Persons dan relationship:** Saya bersama Anggota 2, Anggota 3, Anggota 4, Anggota 5, dan Anggota 6 (6 orang hadir dalam rapat), serta Anggota 7, Anggota 8, Anggota 9, Anggota 10, dan Anggota 11 (5 orang berhalangan hadir). Kesebelasnya adalah rekan satu kelompok tugas mata kuliah Astrowisata dengan kedudukan setara.
+
+**Objective dan initial state:**
+- **Objective:** Menyepakati satu lokasi final untuk dianalisis potensi wisata astronominya, menjembatani perbedaan pandangan antara keinginan memutus cepat dan kewajiban menghargai lima anggota yang absen, serta menetapkan mekanisme pengesahan keputusan yang mengikat bagi kesebelas anggota.
+- **Initial State:** Enam anggota hadir condong memilih Karimunjawa, namun terjadi perbedaan sikap antara dorongan untuk langsung mengesahkan keputusan malam itu (Anggota 2 & 3) dan kekhawatiran atas absennya lima anggota lain (Anggota 6).
+
+## Evidence
+
+::: {.evidence-block}
+### Transkrip Percakapan Rapat Daring Tugas Kelompok Astrowisata (27 November 2026)
+
+- **Saya:** "Selamat malam teman-teman. Malam ini kita berenam hadir di rapat, sementara lima rekan kita lainnya (Anggota 7 sampai Anggota 11) berhalangan bergabung. Agenda utama kita adalah menyepakati satu lokasi final untuk analisis potensi wisata astronomi. Dari kandidat lokasi yang ada, bagaimana pandangan kalian?"
+- **Anggota 4:** "Menurut saya lokasi yang paling kuat untuk dianalisis adalah Karimunjawa. Tingkat polusi cahayanya rendah, punya potensi ekowisata bahari dan pengamatan langit malam, dan data citra satelit serta informasi akses transportasinya lengkap di internet."
+- **Anggota 5:** "Saya sependapat dengan Anggota 4. Data sekunder Karimunjawa cukup untuk dibagi ke 11 anggota tanpa perlu survei lapangan langsung."
+- **Anggota 2:** "Kalau sudah sama-sama cocok, bagaimana kalau malam ini langsung kita ketok palu saja Karimunjawa sebagai lokasi final, lalu kita langsung bagi tugas untuk 11 orang supaya tidak membuang waktu?"
+- **Anggota 3:** "Iya, saya setuju langsung diputuskan malam ini karena minggu depan jadwal kuliah sudah padat."
+- **Anggota 6:** "Saya juga condong ke Karimunjawa secara materi. Tetapi yang hadir malam ini baru 6 dari 11 orang, masih ada 5 orang yang belum tahu hasil pembahasan kita. Saya kurang nyaman kalau langsung diketok final tanpa meminta persetujuan mereka dulu."
+- **Saya:** "Terima kasih masukannya. Di satu sisi, Anggota 2 dan Anggota 3 membutuhkan kepastian lokasi secepatnya agar pengerjaan analisis tidak mepet tenggat. Di sisi lain, Anggota 6 mengingatkan hal penting bahwa absennya 5 dari 11 anggota bukan berarti persetujuan otomatis. Bagaimana jika kita ambil jalan tengah: malam ini kita berenam menyepakati Karimunjawa sebagai kandidat lokasi utama, lalu kita kirimkan ringkasan alasan pemilihan Karimunjawa ke grup untuk dimintai persetujuan atau sanggahan dari Anggota 7 sampai Anggota 11 maksimal hingga besok, 28 November 2026 pukul 20.00 WIB?"
+- **Anggota 2:** "Kalau dibatasi maksimal 24 jam sampai besok pukul 20.00 WIB saya setuju, asalkan lewat dari jam itu jika tidak ada sanggahan maka Karimunjawa otomatis sah sebagai lokasi final."
+- **Anggota 4:** "Setuju. Saya akan menuliskan tiga poin data pendukung Karimunjawa di pesan grup supaya kelima teman yang absen bisa langsung menilai kelayakannya."
+- **Anggota 6:** "Itu adil. Saya akan menghubungi Anggota 7 dan Anggota 8 secara personal setelah rapat ini, lalu minta bantuan teman lain untuk menghubungi Anggota 9, 10, dan 11 agar semuanya mengecek grup sebelum besok pukul 20.00 WIB."
+- **Saya:** "Baik, berarti kesepakatan kita jelas dan tercatat: pertama, enam anggota hadir menyepakati Karimunjawa sebagai kandidat lokasi utama; kedua, Anggota 4 menuliskan tiga poin dasar pemilihan Karimunjawa di grup malam ini pukul 21.15 WIB; ketiga, saya menghubungi Anggota 9, 10, dan 11 sementara Anggota 6 menghubungi Anggota 7 dan 8 untuk konfirmasi; keempat, keputusan menjadi final pada 28 November 2026 pukul 20.00 WIB setelah kelima anggota tersebut memberikan respons atau melewati batas waktu konfirmasi. Apakah semua sepakat dengan rumusan ini?"
+- **Anggota 2, 3, 4, 5, dan 6:** "Sepakat."
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memetakan perbedaan posisi, kepentingan, dan hak suara kesebelas anggota kelompok (6 hadir dan 5 absen) secara setara tanpa mengabaikan hampir separuh anggota yang berhalangan hadir. |
+| **Objective & state** | Mengelola perbedaan kondisi anggota dari yang sudah siap bertindak (*Action/Desire*) hingga yang belum terpapar informasi rapat (*Target*) menuju satu prosedur keputusan bertahap. |
+| **Repertoire & language** | Menggunakan teknik parafrasa kepentingan (merangkum kebutuhan kecepatan Anggota 2–3 dan kebutuhan keadilan partisipasi Anggota 6), menyajikan opsi kompromi terukur, dan menghindari asumsi bahwa ketidakhadiran sama dengan persetujuan. |
+| **Response & adaptation** | Menyesuaikan usulan mekanisme pengesahan dengan menambahkan batas waktu tegas 24 jam (hingga 28 November 2026 pukul 20.00 WIB) untuk merespons keberatan Anggota 2 dan Anggota 3 terkait efisiensi jadwal pengerjaan. |
+| **Agreement/action** | Menghasilkan kesepakatan bertahap (*provisional agreement*) lengkap dengan pembagian penanggung jawab pengiriman ringkasan data (Anggota 4), pengingat personal bagi kelima anggota absen (Saya dan Anggota 6), serta tenggat pengesahan final. |
+| **Relationship outcome** | Jalur tugas tetap bergerak maju tanpa mengorbankan rasa keadilan dan kepercayaan antarkesebelas anggota kelompok. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Gemini digunakan untuk memeriksa kelengkapan pemetaan multi-stakeholder (TAIDA, posisi vs kepentingan, pencatatan *dissent*) dan memastikan tidak ada kalimat ambigu pada rumusan kesepakatan.
+- **Prompt penting:**
+  > "Bantu evaluasi catatan rapat daring kelompok Astrowisata tanggal 27 November 2026 (6 hadir dari 11 anggota) ini agar struktur Stakeholder Map, multi-state TAIDA, pencatatan dissent, dan kesepakatan bersyaratnya tertulis secara spesifik dan bebas dari kata-kata ambigu."
+- **Pemeriksaan accuracy, privacy, dan authority:** Kronologi rapat daring tanggal 27 November 2026 dengan kehadiran 6 dari 11 anggota, kecenderungan memilih lokasi Karimunjawa, serta penundaan status final karena menunggu respons 5 anggota yang tidak hadir ditulis sesuai fakta kejadian nyata, dengan menyamarkan identitas rekan kelompok sebagai Anggota 2 hingga Anggota 11.
+- **Apa yang tetap dipelajari sebagai manusia:** Dalam negosiasi banyak pihak, keputusan yang terburu-buru disahkan saat hampir separuh anggota absen (5 dari 11 orang) berisiko menciptakan kepatuhan semu; menyisakan ruang konfirmasi berbatas waktu menjaga legitimasi keputusan bersama.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+> *"Cara merangkumnya pas banget. Jadi meskipun tadi kita berenam sudah condong ke Karimunjawa, lima teman yang berhalangan hadir tetap merasa dihargai karena dikasih waktu konfirmasi sampai besok jam 8 malam sebelum diketok palu."*
+
+**Adaptation/replay:**
+Menerapkan prinsip *ilusi keheningan* (ketidakhadiran 5 anggota bukan berarti setuju) dengan mengubah keputusan langsung menjadi kesepakatan bersyarat selama 24 jam.
+
+**Next practice:**
+Sebelum rapat daring kelompok berikutnya dimulai, saya akan meminta anggota yang berhalangan hadir untuk menitipkan preferensi atau batas keberatannya secara tertulis minimal 2 jam sebelum rapat agar keputusan final dapat langsung disahkan di dalam rapat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan seluruh sebelas anggota kelompok (6 hadir dan 5 absen) beserta posisi, kepentingan, kendala waktu, dan hak suara masing-masing secara proporsional. |
+| **Objective & State** | 4 | Membedakan tingkat kesiapan (*state* TAIDA) antara enam anggota hadir dan lima anggota absen serta menyelaraskannya ke tujuan bersama. |
+| **Repertoire, Language & AI** | 3 | Melakukan parafrasa dua kepentingan berbeda, merumuskan tiga opsi, mencatat *dissent* batas waktu, dan membatasi peran AI pada pengecekan struktur. |
+| **Response & Adaptation** | 4 | Mengadaptasi usulan penundaan menjadi mekanisme konfirmasi tertulis berbatas waktu 24 jam hingga 28 November 2026 pukul 20.00 WIB. |
+| **Agreement, Action & Relationship** | 3 | Menyepakati pembagian peran komunikasi pascarapat secara eksplisit dan menjaga keutuhan relasi 11 anggota tanpa memaksakan keputusan sepihak. |
+
+**Total:** 18 / 20 - Lanjut
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -22,4 +22,124 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Community map
+
+Topik: Ideasi sumber pemasukan baru GCORP (Divisi Bisnis milik UKM GAMAIS ITB) untuk menargetkan pasar luar kampus melalui pembuatan konten *motion graphic* promosi produk digital dengan bantuan AI (Rapat Rutin GCORP, 17 November 2026 pukul 19.30–21.00 WIB).
+
+| Kelompok / Person | Fact yang dibawa | Story / Value | Position awal |
+|---|---|---|---|
+| **Ketua Divisi Bisnis GCORP** | Pemasukan GCORP selama ini hanya berasal dari penjualan *merchandise* di dalam kampus dan belum ada lini pemasukan untuk pasar luar kampus | Kemandirian finansial divisi bisnis dan perluasan jangkauan manfaat karya GCORP ke luar kampus | "Kita perlu menggali ide sumber pemasukan baru di luar *merchandise* yang menyasar pasar luar kampus." |
+| **Pengusul Ide (Anggota Rapat A)** | GCORP memiliki produk digital yang dapat dibeli masyarakat umum tanpa kendala pengiriman fisik, tetapi belum dipromosikan secara rutin | Inovasi pemasaran digital dan pemanfaatan aset produk yang sudah ada | "Kita buat konten promosi produk digital milik GCORP untuk menjangkau pembeli di luar kampus." |
+| **Saya (Staf Desain / Kreatif GCORP)** | Pembuatan video promosi secara manual dari nol membutuhkan waktu produksi lama, sedangkan pemanfaatan AI dapat mempercepat pembuatan aset *motion graphic* | Efisiensi waktu produksi kreatif, kualitas visual yang menarik, dan kelayakan eksekusi | "Ide konten promosi produk digital bisa kita jalankan dalam format *motion graphic* dengan bantuan AI agar produksinya cepat dan terukur." |
+| **Anggota Rapat Lainnya (Staf Pemasaran & Pengurus Lain)** | Belum memiliki alternatif ide lain selama sesi *brainstorming* sehingga cenderung diam menunggu arah diskusi | Kejelasan pembagian tugas, beban kerja yang realistis, dan kepastian langkah sebelum berkomitmen | Belum mengajukan posisi spesifik di awal karena belum memiliki gambaran format konten yang mudah dieksekusi |
+
+## Tiga frames dan lima options
+
+**Tiga frames yang diuji dalam deliberasi:**
+1. **Frame Pencarian Profit Cepat (*Revenue Hunting*):** Berfokus pada desakan mencari sumber uang baru secepat mungkin tanpa memetakan kapasitas produksi tim.
+2. **Frame Keterbatasan Waktu & Tenaga (*Production Constraint*):** Berfokus pada anggapan bahwa membuat konten rutin untuk pasar luar kampus akan memakan waktu terlalu lama jika dikerjakan secara manual.
+3. **Frame Akselerasi Kreatif Berbantuan AI (*AI-Assisted Ideation & Execution*):** Bingkai yang paling membuka partisipasi rapat karena memosisikan bantuan AI sebagai alat untuk menurunkan hambatan teknis produksi *motion graphic*, sehingga anggota yang tadinya belum punya ide dapat ikut berkontribusi dalam distribusi dan evaluasi.
+
+**Lima options yang dihasilkan:**
+1. Menunda keputusan hingga rapat rutin berikutnya karena baru muncul satu usulan ide di forum.
+2. Membuat konten video *live-action* promosi produk digital melalui proses syuting dan penyuntingan manual.
+3. Membuat poster promosi statis biasa tanpa elemen gerak untuk diunggah ke media sosial.
+4. Membuat konten ***motion graphic* promosi produk digital dengan bantuan AI** sebagai program uji coba (*pilot*) selama 14 hari untuk menjangkau pasar luar kampus.
+5. Membuka sistem kemitraan *reseller* eksternal untuk menjual produk digital tanpa membuat konten promosi internal.
+
+## Deliberation, safeguard, dan collective action
+
+Dalam rapat rutin GCORP tanggal 17 November 2026, tidak terjadi penolakan terhadap gagasan perluasan pasar luar kampus. Namun, rapat menghadapi situasi kebuntuan ideasi (*ideation bottleneck*): setelah Ketua Divisi Bisnis membuka forum pencarian ide di luar *merchandise*, hanya satu anggota yang mengusulkan ide konten promosi produk digital, sementara anggota lainnya tidak memiliki ide dan cenderung diam.
+
+Saya menerapkan prinsip **keheningan bukan persetujuan otomatis** dengan mengajak anggota yang diam untuk menyampaikan kendala atau pertimbangan mereka terhadap ide konten tersebut. Dari dialog tersebut terungkap bahwa anggota lain bukan tidak setuju, melainkan belum memiliki gambaran bentuk konten yang praktis dan khawatir proses pembuatannya memakan waktu lama. Saya kemudian merumuskan eksekusi berupa konten *motion graphic* berbantuan AI agar proses pembuatan aset visual dan animasi menjadi jauh lebih cepat.
+
+**Sufficient agreement:** Seluruh 10 peserta rapat rutin GCORP (100%) menyepakati **Opsi 4** (pembuatan konten *motion graphic* promosi produk digital dengan bantuan AI sebagai uji coba 14 hari), tanpa ada suara penolakan maupun abstain.
+
+**Safeguards (Perlindungan Risiko):**
+- Bantuan AI dibatasi pada pembuatan draf skrip, ilustrasi vektor, dan elemen gerak dasar; pemeriksaan akurasi harga, tautan pembelian, dan kesesuaian nilai organisasi wajib dilakukan secara manual oleh tim kreatif sebelum unggah.
+- Anggaran alat AI ditetapkan Rp0 (menggunakan fitur gratis/akun yang sudah tersedia) sehingga kas divisi tidak menanggung risiko kerugian finansial.
+- Uji coba dibatasi sebanyak 3 konten *motion graphic* dalam 14 hari (18 November–1 Desember 2026) agar beban kerja tim tetap terkendali.
+
+**Collective action dan jadwal review:**
+- **Saya (Staf Desain / Kreatif):** Menyusun dan memproduksi 3 konten *motion graphic* promosi produk digital dengan bantuan AI pada periode 18 November–1 Desember 2026.
+- **Pengusul Ide (Anggota Rapat A):** Menyusun rincian deskripsi produk digital, keunggulan manfaat, dan tautan pemesanan untuk dicantumkan pada takarir (*caption*) unggahan.
+- **Anggota Rapat Lainnya (Staf Pemasaran & Pengurus):** Membantu distribusi konten ke kanal publik luar kampus serta mencatat jumlah jangkauan, klik tautan, dan transaksi yang masuk.
+- **Review terbuka:** Dilaksanakan pada rapat rutin GCORP tanggal 2 Desember 2026 pukul 19.30 WIB untuk mengevaluasi data performa ketiga konten *motion graphic*.
+
+## Konteks performance
+
+**Tanggal dan setting:** 17 November 2026 pukul 19.30–21.00 WIB, rapat rutin GCORP (Divisi Bisnis milik UKM GAMAIS ITB).
+
+**Persons dan relationship:** Saya (Staf Desain/Kreatif GCORP), Ketua Divisi Bisnis, Pengusul Ide (Anggota Rapat A), serta 7 pengurus GCORP lainnya (total 10 peserta rapat dalam satu divisi bisnis organisasi kemahasiswaan).
+
+**Objective dan initial state:**
+- **Objective:** Menghasilkan kesepakatan tindakan yang konkret dari sesi ideasi sumber pemasukan luar kampus, memfasilitasi anggota yang belum memiliki ide agar terlibat aktif dalam perumusan langkah, dan mengunci rencana produksi konten *motion graphic* berbantuan AI.
+- **Initial State:** Forum membutuhkan ide sumber pemasukan di luar *merchandise* untuk pasar luar kampus; satu anggota mengusulkan ide konten promosi produk digital, sementara anggota lain tidak memiliki ide dan suasana rapat cenderung pasif.
+
+## Evidence
+
+::: {.evidence-block}
+### Transkrip Percakapan Rapat Rutin GCORP — UKM GAMAIS ITB (17 November 2026)
+
+- **Ketua Divisi Bisnis:** "Rekan-rekan, malam ini kita bahas ide-ide untuk mencari pemasukan GCORP selain dari berjualan *merchandise*, sekaligus mencoba menargetkan pasar yang lebih luas di luar kampus dibanding hanya mahasiswa dalam kampus. Silakan teman-teman sampaikan ide yang terlintas."
+- **Anggota Rapat A (Pengusul Ide):** "Saya punya ide. Kita kan sudah punya produk digital milik GCORP yang bisa diakses siapa saja tanpa perlu kirim barang fisik. Bagaimana kalau kita buat konten media sosial yang secara khusus mempromosikan produk digital milik GCORP ke audiens luar kampus?"
+- **Ketua Divisi Bisnis:** "Ide yang menarik karena produk digital tidak butuh ongkos kirim. Bagaimana dengan teman-teman yang lain, apakah ada usulan ide lain atau tanggapan?"
+- *(Suasana rapat sempat hening selama beberapa detik karena anggota rapat lainnya tidak memiliki usulan ide tambahan.)*
+- **Saya:** "Sepertinya teman-teman belum ada ide tambahan lain, dan ide dari Anggota A soal konten promosi produk digital ini sudah sangat relevan untuk pasar luar kampus. Sebelum kita langsung menyetujuinya, saya ingin memastikan ke teman-teman yang tadi belum bersuara: apakah ada kendala waktu, teknis, atau hal lain yang membuat kalian ragu untuk menjalankan ide konten ini?"
+- **Anggota Rapat B:** "Sebenarnya tidak ada penolakan sama sekali, saya setuju saja dengan idenya. Tadi saya diam karena belum ada ide lain dan sempat membayangkan kalau bikin video promosi dari nol pasti butuh waktu editing yang lama."
+- **Anggota Rapat C:** "Iya, saya juga sependapat. Kalau konsepnya jelas dan tidak memakan waktu produksi terlalu lama, saya siap bantu bagian publikasi dan pencatatan respons pembelinya."
+- **Saya:** "Terima kasih konfirmasinya. Untuk mengatasi kendala waktu produksi tersebut, saya mengusulkan format kontennya kita buat dalam bentuk *motion graphic* dengan bantuan AI untuk mempercepat pembuatan aset visual dan animasinya. Supaya terukur, kita sepakati uji coba membuat 3 konten *motion graphic* promosi produk digital selama 14 hari dari 18 November sampai 1 Desember 2026 dengan anggaran alat Rp0. Anggota A menyiapkan materi deskripsi produk digital, saya memproduksi 3 *motion graphic*-nya dibantu AI, dan teman-teman lain membantu penyebaran serta pencatatan klik tautan dan penjualan luar kampus. Bagaimana, apakah semua sepakat?"
+- **Ketua Divisi Bisnis & Seluruh Peserta Rapat:** "Sepakat, format *motion graphic* berbantuan AI jauh lebih realistis. Kita evaluasi hasilnya di rapat rutin tanggal 2 Desember 2026 pukul 19.30 WIB."
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memahami dinamika 10 pengurus GCORP dalam rapat ideasi: ketua yang mendorong ekspansi pasar, satu anggota yang aktif menyumbang ide konten, serta anggota lain yang tidak memiliki ide alternatif namun tetap perlu dilibatkan. |
+| **Objective & state** | Memisahkan fakta (hanya ada satu ide konten produk digital dan anggota lain belum punya ide) dari asumsi pasif, lalu mengubah kondisi ideasi yang terhenti menjadi kesepakatan produksi yang siap dijalankan. |
+| **Repertoire & language** | Menggunakan teknik **intervensi suara sunyi** untuk memeriksa alasan di balik keheningan peserta rapat, melakukan *reframing* berbasis efisiensi AI, dan menyajikan lima opsi tindakan sebelum menyepakati uji coba. |
+| **Response & adaptation** | Ketika peserta rapat mengungkapkan bahwa keheningan mereka disebabkan belum adanya ide lain dan kekhawatiran lamanya proses produksi video, saya langsung mengadaptasi format konten menjadi *motion graphic* berbantuan AI. |
+| **Agreement/action** | Mencapai kesepakatan bulat (10 dari 10 peserta setuju) dengan pembagian tugas spesifik untuk 3 konten *motion graphic* pada 18 November–1 Desember 2026 dan evaluasi pada 2 Desember 2026. |
+| **Relationship outcome** | Modal sosial dan rasa memiliki (*sense of ownership*) seluruh anggota tetap terjaga karena keputusan tidak diambil secara sepihak di tengah keheningan forum, melainkan dikonfirmasi bersama. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Gemini digunakan untuk membantu menyusun dokumen portofolio ini*.
+- **Prompt penting:**
+  > "Bantu susun rumusan kesepakatan uji coba untuk pembuatan konten motion graphic promosi produk digital."
+- **Bagian output yang diubah/ditolak:** AI sempat menuliskan adanya konflik penolakan antardivisi di dalam rapat. Saran tersebut **ditolak** karena pada kejadian nyata tanggal 17 November 2026 tidak ada penolakan di forum; rapat cenderung mengarah pada ideasi di mana satu orang mengusulkan ide konten sementara yang lain tidak memiliki ide.
+- **Pemeriksaan accuracy, privacy, dan authority:** Fakta rapat rutin GCORP (Divisi Bisnis UKM GAMAIS ITB) tanggal 17 November 2026, pembahasan ide pemasukan di luar *merchandise* untuk pasar luar kampus, serta kesepakatan membuat konten *motion graphic* berbantuan AI ditulis sesuai kenyataan, tanpa menyebutkan nama pribadi pengurus maupun nominal keuangan internal organisasi.
+- **Apa yang tetap dipelajari sebagai manusia:** Dalam rapat ideasi komunitas, ketiadaan ide dari sebagian besar peserta sering membuat forum hening dan rawan menghasilkan kepatuhan pasif; menanyakan kendala teknis secara terbuka dan menawarkan solusi alat yang tepat (seperti *motion graphic* berbantuan AI) mengubah keheningan menjadi komitmen kerja bersama.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+> *"Tadi sempat bingung mau mengusulkan ide apa lagi setelah ide konten produk digital muncul, tetapi usulan eksekusi pakai motion graphic berbantuan AI membuat pembagian kerjanya langsung kebayang dan ringan dijalankan."*
+
+**Adaptation/replay:**
+Mengubah pola fasilitasi dari sekadar menunggu ide baru muncul menjadi mengonfirmasi kesiapan anggota terhadap satu ide yang sudah ada dan menyederhanakan proses produksinya menggunakan AI.
+
+**Next practice:**
+Pada rapat evaluasi tanggal 2 Desember 2026, saya akan mempresentasikan perbandingan waktu produksi *motion graphic* berbantuan AI dengan data jangkauan audiens luar kampus agar divisi memiliki standar kerja baku untuk konten berikutnya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Melibatkan seluruh peserta rapat ideasi GCORP secara setara, baik pengusul ide maupun anggota yang belum memiliki ide alternatif. |
+| **Objective & State** | 4 | Memetakan secara jelas antara fakta kondisi ideasi, interpretasi teknis produksi, nilai efisiensi, dan posisi peserta rapat. |
+| **Repertoire, Language & AI** | 4 | Menerapkan intervensi suara sunyi, menguji tiga *frames* dan lima opsi, serta menetapkan batas kontrol manusia atas penggunaan AI dalam *motion graphic*. |
+| **Response & Adaptation** | 4 | Merespons kekhawatiran durasi produksi konten dengan mengusulkan format *motion graphic* berbantuan AI dalam skema *pilot* 14 hari. |
+| **Agreement, Action & Relationship** | 3 | Mengunci kesepakatan bulat (10/10 setuju) dengan pembagian tugas produksi, distribusi, pencatatan data, dan jadwal evaluasi 2 Desember 2026. |
+
+**Total:** 19 / 20 - Lanjut
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
