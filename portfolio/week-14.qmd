@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,115 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Communication design
+
+**Persons:** Saya sebagai staf desainer di GCORP (Divisi Bisnis UKM GAMAIS ITB), Ketua Event GCORP sebagai pemberi tugas dan peninjau berwenang, serta calon pembeli pada halaman web sebagai audiens akhir.  
+**Objective:** Menyelesaikan permintaan tugas desain tambahan mendadak pada 29 November 2026 pukul 19.00–21.00 WIB—yakni satu poster sampul untuk web dan desain *display* untuk setiap produk yang dijual—dalam batas waktu janji 2 jam, dengan mengerjakan hampir seluruh desain secara manual dan membatasi peran AI hanya untuk meningkatkan resolusi (*scale-up*) aset gambar lama yang buram karena tautan Canva maupun Figma aslinya tidak ditemukan.
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Meningkatkan resolusi (*scale-up*) aset visual lama yang buram karena file sumber Canva/Figma tidak ditemukan | Asisten pemrosesan visual (*image upscaler & enhancer*) | Memilih aset lama yang relevan, menjalankan *scale-up* awal, dan memeriksa distorsi gambar |
+| Memperbaiki bagian teks huruf yang rusak akibat pemrosesan AI serta menyusun tata letak poster sampul web | Tidak digunakan (dikerjakan manual) | Menulis ulang seluruh elemen teks secara manual agar tajam dan akurat, serta merancang komposisi poster sampul web |
+| Membuat desain *display* untuk setiap produk yang dijual | Tidak digunakan (dikerjakan manual) | Menyusun bingkai *display*, foto produk, varian, dan harga secara manual sesuai identitas visual GCORP |
+| Menegosiasikan komitmen waktu 2 jam (19.00–21.00 WIB) dengan Ketua Event dan mengesahkan hasil akhir | Tidak digunakan | Saya menyanggupi tenggat 2 jam secara langsung dan Ketua Event memeriksa serta menyetujui seluruh file final |
+
+## Prompt dan output
+
+Pada 29 November 2026 pukul 19.00 WIB, ketika mulai mengerjakan poster sampul web dan *display* produk secara manual dalam batas waktu 2 jam, terdapat satu aset visual dasar dari edisi lama yang dibutuhkan kembali, tetapi tautan file sumber Canva maupun Figma-nya tidak ditemukan sehingga hanya tersisa file gambar beresolusi rendah (buram). Karena waktu terbatas, saya menggunakan alat AI pemrosesan gambar dengan instruksi (*prompt*) berikut:
+
+> “Tingkatkan resolusi (*scale-up*) dan pertajam detail visual gambar aset desain lama ini ke kualitas tinggi tanpa mengubah struktur objek ilustrasi utamanya, serta bersihkan artefak piksel buram di bagian latar.”
+
+**Temuan pada output AI:**
+Output AI berhasil meningkatkan ketajaman garis ilustrasi dan latar gambar sehingga tidak lagi buram. Namun, sebagaimana kelemahan umum AI pada desain grafis, AI menghasilkan **kesalahan bentuk pada bagian teks huruf** (beberapa huruf pada tulisan lama berubah menjadi karakter yang tidak terbaca dan bentuk tipografinya bergeser).
+
+## Human revision
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| Teks huruf pada hasil *scale-up* berubah bentuk dan sebagian huruf menjadi kabur/tidak terbaca | Menghapus seluruh area teks hasil *scale-up* AI, lalu mengetik ulang seluruh tulisan secara manual menggunakan jenis huruf (*font*) resmi GCORP | Akurasi keterbacaan informasi dan mengatasi kelemahan AI pada bagian teks huruf |
+| Hanya berupa satu aset dasar yang sudah tajam | Mengolah aset tersebut secara manual menjadi poster sampul web lengkap serta merancang seluruh desain *display* tiap produk dari awal secara manual | Menjaga kendali penuh atas tata letak, daftar produk, dan rincian harga |
+| Kontras warna sedikit bergeser setelah proses *upscale* | Menyelaraskan kembali kode warna agar sesuai dengan palet identitas visual GCORP | Konsistensi identitas visual organisasi |
+
+Ketua Event memeriksa seluruh hasil desain pada pukul 20.48 WIB (sebelum batas waktu 2 jam berakhir pada pukul 21.00 WIB) dan meminta sedikit penyesuaian ukuran angka harga pada satu *display* produk agar lebih jelas dibaca di layar ponsel. Saya langsung merevisinya secara manual sebelum pukul 21.00 WIB.
+
+## Privacy, authority, dan alasan berhenti
+
+- **Privacy:** Aset yang diunggah ke alat AI hanyalah satu gambar grafis lama yang bersifat publik; tidak ada data pribadi panitia, daftar kontak, nomor rekening, maupun dokumen internal organisasi yang dimasukkan ke dalam AI.
+- **Authority:** Otoritas kreatif, penyusunan tata letak manual, verifikasi ejaan teks dan harga, serta persetujuan akhir tetap dipegang sepenuhnya oleh saya sebagai desainer dan Ketua Event GCORP.
+- **Alasan tidak menggunakan lebih banyak AI:** Hampir seluruh proses desain memang saya kerjakan secara manual karena jumlah desain yang diminta tergolong kecil dan dapat diselesaikan dalam 2 jam (19.00–21.00 WIB). AI tidak digunakan untuk membuat draf tata letak maupun menghasilkan teks di dalam gambar karena AI sering melakukan kesalahan pada bagian teks huruf grafis sehingga justru akan memperlambat waktu revisi.
+
+## Konteks performance
+
+**Tanggal dan setting:** 29 November 2026 pukul 19.00–21.00 WIB, koordinasi kerja cepat antara staf desainer dan Ketua Event GCORP (Divisi Bisnis UKM GAMAIS ITB).
+
+**Persons dan relationship:** Saya (Staf Desainer GCORP) dan Ketua Event GCORP (penanggung jawab kegiatan penjualan). Hubungan kerja kolaboratif dalam satu divisi bisnis organisasi kemahasiswaan.
+
+**Objective dan initial state:**
+- **Objective:** Menyelesaikan permintaan tugas desain tambahan mendadak (poster sampul web dan desain *display* untuk setiap produk yang dijual) dalam waktu 2 jam (19.00–21.00 WIB) secara akurat, dengan memanfaatkan AI secara terbatas untuk menyelamatkan aset gambar lama yang buram akibat hilangnya tautan Canva/Figma.
+- **Initial State:** Ketua Event meminta dua jenis aset desain tambahan yang belum dibahas pada rapat sebelumnya; jumlah desain kecil sehingga saya menyanggupi selesai dalam 2 jam, namun terkendala satu aset lama yang buram karena tautan sumber Canva/Figma-nya tidak ditemukan.
+
+## Evidence
+
+::: {.evidence-block}
+### Transkrip Koordinasi Tugas Desain Tambahan & Pemeriksaan Hasil (29 November 2026, 19.00–21.00 WIB)
+
+- **Ketua Event GCORP (Pukul 19.00 WIB):** "Halo, maaf mendadak. Ada beberapa tugas desain tambahan untuk web penjualan kita yang sebelumnya belum sempat dibahas di rapat, yaitu desain poster sampul untuk web dan desain *display* untuk setiap produk yang kita jual. Apakah kamu bisa bantu kerjakan malam ini?"
+- **Saya:** "Halo, baik saya setuju mengerjakannya. Karena jumlah produk yang perlu dibuatkan desain *display*-nya hanya sedikit dan ditambah satu poster sampul web, saya sanggupi dan berjanji akan selesai dalam 2 jam, maksimal pukul 21.00 WIB. Boleh minta daftar pasti nama produk dan harga resminya?"
+- **Ketua Event GCORP:** "Terima kasih banyak sudah menyanggupi selesai dalam 2 jam. Ini daftar nama produk dan harganya sudah saya kirimkan."
+- **Saya (Pukul 20.48 WIB — Pemeriksaan Hasil):** "Halo, sesuai janji 2 jam tadi, poster sampul web dan seluruh desain *display* produk sudah selesai saya kerjakan. Hampir semuanya saya susun manual; tadi ada satu aset visual lama yang tautan Canva dan Figma-nya tidak ketemu sehingga gambarnya buram, jadi saya pakai AI hanya untuk *scale-up* resolusi gambarnya, lalu bagian teks hurufnya saya perbaiki dan tulis ulang manual agar tidak ada huruf yang salah. Silakan dicek apakah sudah sesuai."
+- **Ketua Event GCORP (Pukul 20.53 WIB):** "Sudah saya cek semua hasilnya. Gambarnya tajam dan tata letaknya rapi. Hanya minta tolong ukuran teks harga pada satu *display* produk diperbesar sedikit supaya lebih jelas terbaca, sisanya sudah oke."
+- **Saya (Pukul 20.58 WIB):** "Siap, ukuran teks harga pada *display* produk tersebut sudah saya perbesar secara manual dan file finalnya sudah saya kirim kembali sebelum pukul 21.00 WIB."
+- **Ketua Event GCORP:** "Mantap, tepat waktu sesuai janji 2 jam. Terima kasih banyak."
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Menghormati kebutuhan mendesak Ketua Event tanpa menyalahkan kurangnya pembahasan di rapat sebelumnya, serta menjaga kredibilitas sebagai desainer yang menepati komitmen waktu 2 jam (19.00–21.00 WIB). |
+| **Objective & state** | Mengidentifikasi kendala teknis spesifik (hilangnya tautan Canva/Figma aset lama yang buram) di tengah tenggat 2 jam dan menyelesaikannya secara proporsional tanpa mengorbankan kualitas visual. |
+| **Repertoire & language** | Menggunakan AI hanya sebagai alat bantu *scale-up* gambar beresolusi rendah, sekaligus melakukan tinjauan kritis terhadap kesalahan teks huruf yang dihasilkan AI dengan memperbaikinya secara manual. |
+| **Response & adaptation** | Menimpa dan mengetik ulang seluruh elemen teks huruf yang rusak akibat pemrosesan *upscale* AI, mengerjakan desain *display* produk secara manual, serta merespons cepat masukan Ketua Event pada pukul 20.53 WIB. |
+| **Agreement/action** | Komitmen selesai dalam 2 jam (19.00–21.00 WIB) dipenuhi secara konkret: seluruh desain final terkirim pada pukul 20.58 WIB (2 menit sebelum tenggat pukul 21.00 WIB). |
+| **Relationship outcome** | Kepercayaan Ketua Event tetap terjaga karena tugas tambahan terselesaikan tepat waktu dengan ketelitian tinggi dan kejujuran dalam menjelaskan proses pengerjaannya. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Alat AI pemrosesan gambar digunakan secara terbatas hanya untuk meningkatkan resolusi (*scale-up*) satu aset desain lama yang buram karena tautan Canva maupun Figma-nya tidak ditemukan, sementara Gemini digunakan untuk membantu menyusun portofolio ini.
+- **Prompt penting:**
+  > "Tingkatkan resolusi (scale-up) dan pertajam detail visual gambar aset desain lama ini ke kualitas tinggi tanpa mengubah struktur objek ilustrasi utamanya, serta bersihkan artefak piksel buram di bagian latar."
+- **Bagian output yang diubah/ditolak:** Pada gambar hasil *scale-up* AI, bagian teks huruf mengalami distorsi bentuk karakter sehingga tidak akurat. Seluruh bagian teks huruf pada keluaran AI tersebut **dihapus dan ditulis ulang secara manual** bersamaan dengan penyusunan manual poster sampul web dan seluruh *display* produk.
+- **Pemeriksaan accuracy, privacy, dan authority:** Kronologi tanggal 29 November 2026 pukul 19.00–21.00 WIB (tugas desain tambahan poster sampul web dan *display* produk yang disanggupi selesai dalam 2 jam karena jumlah kecil, pengerjaan hampir seluruhnya manual, serta penggunaan AI hanya untuk *scale-up* aset lama tanpa tautan Canva/Figma) ditulis sesuai kenyataan tanpa memasukkan data rahasia ke dalam AI.
+- **Apa yang tetap dipelajari sebagai manusia:** AI bermanfaat sebagai penyelamat teknis saat file sumber desain (Canva/Figma) hilang dan waktu mepet, tetapi kompetensi manual manusia tetap mutlak diperlukan—terutama untuk memperbaiki kesalahan teks huruf yang sering dilakukan AI dalam desain grafis.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+> *"Hasil desainnya tajam dan rapi meskipun tadi sempat terkendala file sumber lama yang tidak ketemu, dan janji selesai dalam 2 jam sampai pukul 21.00 WIB benar-benar ditepati."*
+
+**Adaptation/replay:**
+Membatasi pemakaian AI murni pada fungsi *scale-up* kualitas gambar buram agar menghemat waktu, lalu mengambil alih pengerjaan teks huruf dan tata letak secara manual untuk mencegah cacat tipografi.
+
+**Next practice:**
+Menyimpan dan mendokumentasikan seluruh tautan proyek Canva dan Figma GCORP ke dalam satu daftar inventaris terpusat di repositori tim agar kejadian hilangnya file sumber desain lama tidak terulang kembali.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Posisi manusia sebagai pengambil komitmen 2 jam (19.00–21.00 WIB) dan pengoreksi desain manual dibedakan tegas dari peran terbatas AI. |
+| **Objective & State** | 4 | Sasaran penyelesaian poster sampul web dan *display* produk dalam 2 jam tercapai tepat pada pukul 20.58 WIB meski file sumber lama hilang. |
+| **Repertoire, Language & AI** | 4 | Alasan pembatasan AI (hanya *scale-up* aset buram tanpa tautan Canva/Figma) dan revisi manual kesalahan teks huruf AI terdokumentasi jelas. |
+| **Response & Adaptation** | 4 | Kesalahan teks huruf pada hasil *upscale* AI diperbaiki manual, dan masukan ukuran harga dari Ketua Event dituntaskan sebelum pukul 21.00 WIB. |
+| **Agreement, Action & Relationship** | 3 | Janji penyelesaian dalam 2 jam (19.00–21.00 WIB) ditepati sepenuhnya sehingga memelihara kepercayaan dan kerja sama dengan Ketua Event GCORP. |
+
+**Total:** 19 / 20 - Lanjut
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

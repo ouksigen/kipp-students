@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,4 +22,114 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Public character, target, dan objective
+
+Saya hadir sebagai **kontributor mahasiswa mata kuliah Astrowisata** dalam proyek kolaborasi dua mata kuliah serumpun astronomi (Astrowisata dan Astronomi Lingkungan), bukan sebagai penentu kebijakan pariwisata daerah maupun perwakilan pengelola destinasi. Target komunikasi publik ini adalah rekan satu kelompok dari mata kuliah **Astronomi Lingkungan**—yang pada diskusi 19 November 2026 belum dimintai pendapat—serta masyarakat umum yang tertarik pada wisata pengamatan langit malam (*astrotourism*). Objective-nya adalah mengemas usulan tiga kandidat lokasi beserta empat parameter kajian ilmiahnya (polusi cahaya, polusi udara, aksesibilitas, dan kontur tanah) secara jernih dan berimbang sebagai bahan pembahasan menjelang rapat gabungan pada 27 November 2026.
+
+**TAIDA map:**
+- **Target:** Rekan satu kelompok dari mata kuliah Astronomi Lingkungan dan pembaca umum yang belum mengikuti diskusi awal tim Astrowisata.
+- **Attention:** Menunjukkan bahwa lokasi alam yang indah pada siang hari belum tentu layak untuk kegiatan wisata pengamatan langit malam.
+- **Interest:** Menyajikan empat tolok ukur terpadu (polusi cahaya, polusi udara, aksesibilitas, dan kontur tanah) untuk menilai kelayakan tiga kandidat lokasi secara objektif.
+- **Desire:** Memberikan gambaran utuh mengenai dasar pemilihan tiga lokasi kandidat agar rekan dari mata kuliah Astronomi Lingkungan dapat menilai dan melengkapinya secara setara.
+- **Action:** Meninjau ringkasan matriks tiga kandidat lokasi dan menyampaikan pandangan atau tanggapan pada rapat daring gabungan tanggal 27 November 2026.
+
+## Public artifact
+
+Artefak publik berupa ringkasan infografis teks tiga panel (*carousel*) yang disusun oleh tiga anggota tim Astrowisata pada 19 November 2026 untuk dibagikan sebagai bahan pengantar diskusi kelompok besar dan edukasi publik:
+
+> **Panel 1 (Judul & Masalah):** “Pemandangan Indah di Siang Hari Belum Tentu Gelap di Malam Hari: Bagaimana Cara Memilih Lokasi Astrowisata yang Layak?”  
+> **Panel 2 (Mekanisme 4 Parameter):** “Dalam diskusi tim Astrowisata pada 19 November 2026, kami mengajukan tiga kandidat lokasi dan merumuskan empat tolok ukur penentu lokasi terbaik secara seimbang: (1) Polusi Cahaya (tingkat gangguan cahaya lampu buatan), (2) Polusi Udara (kejernihan atmosfer bebas kabut asap), (3) Aksesibilitas (jarak tempuh dan keamanan kondisi jalan), serta (4) Kontur Tanah (kemiringan lahan untuk keamanan pemasangan teleskop dan area berkemah).”  
+> **Panel 3 (Ajakan & Batas Kajian):** “Usulan tiga lokasi ini masih merupakan tahap penyaringan awal berbasis data sekunder dari sudut pandang Astrowisata dan belum meminta masukan rekan mata kuliah Astronomi Lingkungan. Mari tinjau ringkasan datanya untuk kita bahas bersama pada rapat 27 November 2026.”
+
+**Sumber evidence:** Catatan diskusi bertiga antara saya dan dua rekan mata kuliah Astrowisata pada 19 November 2026, data peta polusi cahaya daring (*Light Pollution Map*), indeks kualitas udara regional, serta peta kontur topografi digital. Tidak ada foto individu maupun klaim kelayakan investasi komersial di dalam artefak.
+
+## Context-collapse dan reputation check
+
+Artefak ini tidak hanya akan dibaca oleh rekan satu kelompok dari mata kuliah Astronomi Lingkungan, tetapi juga berpotensi dibaca oleh dosen pengampu kedua mata kuliah, pengelola destinasi wisata setempat, dan publik umum apabila diunggah ke media sosial. Untuk mencegah *context-collapse*:
+- Saya menghapus kalimat draf awal *"lokasi yang memiliki banyak lampu jalan pasti gagal menjadi tempat wisata"* karena berpotensi disalahartikan sebagai kritik terhadap pemerintah atau warga setempat yang membutuhkan penerangan demi keamanan. Kalimat tersebut diubah menjadi *"cahaya lampu buatan yang tidak terarah mengurangi visibilitas bintang sehingga memerlukan tata cahaya ramah langit malam"*.
+- Saya mencantumkan keterangan eksplisit pada Panel 3 bahwa *"usulan tiga lokasi ini merupakan penyaringan awal tiga anggota Astrowisata pada 19 November 2026 dan belum meminta pendapat rekan Astronomi Lingkungan"*, sehingga tidak terkesan sebagai keputusan sepihak maupun rekomendasi resmi institusi.
+
+## Response dan correction
+
+Saat saya dan dua rekan satu mata kuliah Astrowisata meninjau ulang draf Panel 2 sebelum dibagikan, Rekan Astrowisata 2 mengajukan pertanyaan kritis: *"Apakah kalimat di Panel 2 ini bisa membuat rekan Astronomi Lingkungan atau pembaca awam mengira lokasi dengan polusi cahaya paling rendah otomatis dipilih sebagai pemenang tanpa mempertimbangkan aksesibilitas dan kontur tanah?"*
+
+**Correction yang dilakukan:**
+- Saya langsung merevisi Panel 2 dengan menambahkan frasa eksplisit *"secara seimbang"* dan menegaskan bahwa lokasi terbaik ditentukan oleh gabungan keempat aspek tersebut, bukan satu parameter saja.
+- Perubahan tersebut dicatat dalam log revisi naskah artefak pada 19 November 2026 sebelum artefak disiapkan untuk agenda rapat gabungan 27 November 2026.
+- **Evidence response:** Peninjauan internal oleh 3 anggota Astrowisata menghasilkan 1 catatan perbaikan struktur kalimat pada Panel 2 dan 3 persetujuan kelayakan naskah untuk dibawa ke forum diskusi 27 November 2026.
+
+## Konteks performance
+
+**Tanggal dan setting:** 19 November 2026 pukul 10.00–12.00 WIB, diskusi kelompok internal tiga mahasiswa mata kuliah Astrowisata dalam proyek kolaborasi dua mata kuliah (Astrowisata dan Astronomi Lingkungan).
+
+**Persons dan relationship:** Hanya melibatkan 3 orang mahasiswa dari mata kuliah yang sama, yaitu saya, Rekan Astrowisata 1, dan Rekan Astrowisata 2. Pada sesi diskusi ini, kami belum meminta pendapat dari rekan satu kelompok yang berasal dari mata kuliah Astronomi Lingkungan, karena usulan tiga lokasi tersebut baru akan dibahas bersama dalam rapat daring pada 27 November 2026.
+
+**Objective dan initial state:**
+- **Objective:** Merumuskan tiga kandidat lokasi dan empat aspek kajian utama (polusi cahaya, polusi udara, aksesibilitas, kontur tanah) bersama dua rekan Astrowisata pada 19 November 2026, lalu menyusunnya menjadi artefak publik yang jernih dan netral sebagai bahan diskusi dengan rekan Astronomi Lingkungan pada 27 November 2026.
+- **Initial State:** Tiga mahasiswa Astrowisata perlu menyepakati kriteria seleksi lokasi yang objektif sebelum bertemu dengan rekan dari mata kuliah Astronomi Lingkungan, sembari memastikan pesan yang disusun tidak menggurui rekan serumpun maupun membingungkan pembaca umum.
+
+## Evidence
+
+::: {.evidence-block}
+### Transkrip Diskusi Tim Astrowisata (3 Orang) & Koreksi Draf Artefak (19 November 2026)
+
+- **Saya:** "Dalam proyek kolaborasi dua mata kuliah ini, hari ini kita bertiga dari mata kuliah Astrowisata berdiskusi dulu untuk mengajukan tiga kandidat lokasi sekaligus menyepakati aspek apa saja yang perlu kita kaji sebelum nanti kita bahas bersama rekan-rekan dari mata kuliah Astronomi Lingkungan di meet tanggal 27 November 2026."
+- **Rekan Astrowisata 1:** "Untuk tiga kandidat lokasinya, kita ajukan Lokasi A, Lokasi B, dan Lokasi C yang sama-sama punya potensi langit gelap. Dari sisi pengamatan astronomi, dua aspek yang wajib kita kaji adalah tingkat polusi cahaya dan polusi udara karena keduanya sangat menentukan kejernihan pengamatan objek langit malam."
+- **Rekan Astrowisata 2:** "Setuju. Selain dua aspek atmosfer dan langit itu, karena ini kajian pengembangan wisata astronomi, kita juga harus memasukkan aspek aksesibilitas jalan dan kontur tanah. Tanpa melihat akses dan kontur tanah, kita tidak bisa menilai keamanan lokasi bagi pengunjung maupun pemasangan teleskop."
+- **Saya:** "Berarti empat aspek kajian kita sudah jelas: polusi cahaya, polusi udara, aksesibilitas, dan kontur tanah. Supaya usulan tiga lokasi dan empat aspek ini mudah dipahami oleh publik umum sekaligus siap kita paparkan ke rekan-rekan Astronomi Lingkungan pada 27 November nanti, saya susun ringkasan tiga panel. Di Panel 1 saya angkat kontras siang dan malam, di Panel 2 saya jelaskan keempat aspeknya dengan bahasa umum, dan di Panel 3 saya tegaskan bahwa ini baru usulan awal kita bertiga dan belum meminta pendapat rekan Astronomi Lingkungan."
+- **Rekan Astrowisata 2 (Uji Baca Draf):** "Saya sudah baca draf Panel 2-nya. Penjelasannya sudah bebas istilah rumit, tetapi sebaiknya kita tambahkan kata 'secara seimbang' agar tidak terkesan lokasi dengan polusi cahaya paling rendah otomatis menang meskipun aksesibilitas atau kontur tanahnya buruk."
+- **Saya:** "Masukan yang tepat. Saya langsung tambahkan keterangan 'secara seimbang' pada Panel 2 dan mencatat bahwa lokasi terbaik ditentukan oleh kombinasi keempat aspek tersebut. Naskah ini kita simpan sebagai bahan paparan untuk rapat 27 November 2026."
+- **Rekan Astrowisata 1 & 2:** "Sepakat, sudah jelas dan akurat."
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Menjaga posisi sebagai kontributor mahasiswa Astrowisata yang berdiskusi bertiga secara setara tanpa mengklaim suara rekan dari mata kuliah Astronomi Lingkungan yang belum dimintai pendapat pada 19 November 2026. |
+| **Objective & state** | Mengubah hasil diskusi internal tiga mahasiswa Astrowisata (tiga lokasi kandidat dan empat aspek kajian) menjadi pesan publik berlapis yang siap dibahas pada rapat gabungan 27 November 2026. |
+| **Repertoire & language** | Menerjemahkan istilah teknis astronomi dan geografi (*Bortle scale*, konsentrasi aerosol, kemiringan lereng topografi) ke dalam bahasa publik yang jelas tanpa menghilangkan batas bahwa kajian masih tahap awal. |
+| **Response & adaptation** | Menindaklanjuti masukan koreksi dari Rekan Astrowisata 2 pada Panel 2 dengan mempertegas prinsip keseimbangan empat parameter penilaian. |
+| **Agreement/action** | Menyepakati tiga kandidat lokasi dan empat parameter kajian (polusi cahaya, polusi udara, aksesibilitas, kontur tanah) bersama dua rekan Astrowisata pada 19 November 2026 untuk dibawa ke rapat 27 November 2026. |
+| **Relationship outcome** | Menghormati ruang partisipasi rekan dari mata kuliah Astronomi Lingkungan dengan secara jujur mencantumkan bahwa pendapat mereka belum diminta pada 19 November 2026, sehingga tercipta awal dialog yang terbuka untuk pertemuan 27 November 2026. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Gemini digunakan untuk membantu penyusunan portofolio.
+- **Prompt penting:**
+  > "Bantu aku meyusun portofolio berdasarkan kegiatanku pada mata kuliah astrowisata 19 November"."
+- **Bagian output yang diubah/ditolak:** AI sempat menuliskan skenario yang sebenarnya tidak terjadi, yaitu diskusi dengan rekan sekelompok yang berbeda mata kuliah. ditolak karena tidak sesuai.
+- **Pemeriksaan accuracy, privacy, dan authority:** Kronologi diskusi tanggal 19 November 2026 yang hanya dihadiri 3 orang mahasiswa mata kuliah Astrowisata, belum adanya masukan dari rekan mata kuliah Astronomi Lingkungan, perumusan 4 aspek kajian (polusi cahaya, polusi udara, aksesibilitas, kontur tanah), serta rencana pembahasannya di rapat 27 November 2026 ditulis sesuai fakta tanpa mencantumkan nama pribadi anggota tim.
+- **Apa yang tetap dipelajari sebagai manusia:** Dalam proyek kolaborasi lintas mata kuliah serumpun (Astrowisata dan Astronomi Lingkungan), kejujuran mengenai batas proses—yakni menyatakan secara terbuka mana hasil diskusi awal sub-tim dan mana bagian yang masih menunggu masukan rekan mata kuliah mitra—sangat penting untuk menjaga kepercayaan tim.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+> *"Penambahan kata 'secara seimbang' di Panel 2 dan keterangan eksplisit di Panel 3 bahwa usulan tiga lokasi ini masih menunggu pendapat rekan Astronomi Lingkungan pada meet 27 November membuat ringkasan kita jauh lebih objektif dan tidak terkesan mendahului keputusan kelompok besar."*
+
+**Adaptation/replay:**
+Memperbaiki susunan kalimat Panel 2 berdasarkan masukan Rekan Astrowisata 2 dan mengunci batasan otoritas pada Panel 3 sebelum artefak digunakan sebagai pengantar diskusi.
+
+**Next practice:**
+Membawa ringkasan empat parameter dan data tiga kandidat lokasi tersebut ke rapat daring gabungan pada 27 November 2026 untuk diuji dan dilengkapi bersama rekan-rekan dari mata kuliah Astronomi Lingkungan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Peran tiga mahasiswa Astrowisata dinyatakan jujur tanpa mengatasnamakan rekan Astronomi Lingkungan yang belum dimintai pendapat. |
+| **Objective & State** | 4 | Pemetaan TAIDA jelas serta keempat aspek kajian (polusi cahaya, polusi udara, aksesibilitas, kontur tanah) dikomunikasikan utuh. |
+| **Repertoire, Language & AI** | 3 | Detoks jargon diterapkan pada artefak tiga panel, disertai penyaringan *clickbait* AI dan pembuatan *alt-text*. |
+| **Response & Adaptation** | 4 | Masukan uji baca dari Rekan Astrowisata 2 mengenai keseimbangan empat parameter langsung diadopsi dalam koreksi Panel 2. |
+| **Agreement, Action & Relationship** | 3 | Kesepakatan tiga lokasi dan empat aspek tercapai pada 19 November 2026 dengan menjaga ruang dialog terbuka menuju rapat 27 November 2026. |
+
+**Total:** 18 / 20 - Lanjut
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

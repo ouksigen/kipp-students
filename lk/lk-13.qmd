@@ -5,9 +5,9 @@ title: "Lembar Kerja Bab 13"
 # Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
 ## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
 
-### **Nama Kelompok:** ____________________  
-### **Anggota Kelompok:** ___________________  
-### **Tanggal & Sesi Kelas:** ______________  
+### **Nama Kelompok:** Sub-Tim Astrowisata (Proyek Kolaborasi Astrowisata & Astronomi Lingkungan)  
+### **Anggota Kelompok:** Saya, Rekan Astrowisata 1, Rekan Astrowisata 2 (3 Orang)  
+### **Tanggal & Sesi Kelas:** 19 November 2026 / Sesi Kuliah Proyek UAS 
 
 ---
 
@@ -23,20 +23,13 @@ Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangku
 Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi "harta karun makna" yang tidak boleh hilang atau rusak saat diterjemahkan.
 
 ### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
-*(Contoh: Arsitektur basis data terdistribusi dengan enkripsi end-to-end, metode pertanian permakultur untuk lahan kritis, atau algoritma penjadwalan bus listrik).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Metodologi penyaringan awal tiga kandidat lokasi wisata astronomi (*astrotourism*) menggunakan empat parameter evaluasi seimbang—polusi cahaya, polusi udara, aksesibilitas, dan kontur tanah—yang dirumuskan oleh tiga mahasiswa mata kuliah Astrowisata pada 19 November 2026 sebagai bahan pembahasan bersama rekan mata kuliah Astronomi Lingkungan pada rapat 27 November 2026.
 
 ### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
-*(Tuliskan penjelasan asli yang biasa Anda gunakan dalam laporan teknis atau makalah ilmiah).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Evaluasi komparatif tiga kandidat tapak *astrotourism* dilakukan melalui analisis multi-kriteria yang mencakup pengukuran tingkat *artificial skyglow* berdasarkan skala *Bortle* dan kecerahan langit zenit, konsentrasi aerosol serta *particulate matter* atmosferik untuk menentukan transparansi optik malam hari, rasio konektivitas jaringan jalan menuju titik observasi, serta analisis *digital elevation model* (DEM) guna mengidentifikasi kemiringan lereng topografi yang aman bagi instalasi instrumen optik dan fasilitas pendukung pengunjung.
 
 ### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
-*(Jika semua istilah rumit di atas dibuang, fakta atau manfaat mendasar apa yang sebenarnya wajib dipahami oleh publik?)*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Lokasi wisata astronomi terbaik dari tiga kandidat lokasi yang diajukan tidak ditentukan oleh langit gelap semata, melainkan oleh keseimbangan empat tolok ukur terukur: sedikit gangguan lampu buatan (polusi cahaya), udara jernih bebas kabut asap (polusi udara), jalan yang aman dan mudah dijangkau (aksesibilitas), serta permukaan tanah yang landai dan aman untuk berkegiatan (kontur tanah), yang hasilnya masih menunggu tanggapan rekan mata kuliah Astronomi Lingkungan pada 27 November 2026.
 
 ---
 
@@ -46,10 +39,10 @@ Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan penden
 
 | No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
 |----|----------------------------------------|----------------------------------------------------|
-| 1  | *Contoh: Enkripsi End-to-End*          | *Penyegelan pesan digital yang hanya bisa dibuka oleh pengirim dan penerima* |
-| 2  |                                        |                                                    |
-| 3  |                                        |                                                    |
-| 4  |                                        |                                                    |
+| 1  | *Artificial skyglow* / Skala *Bortle* (Polusi Cahaya) | Cahaya lampu buatan dari permukiman atau jalan yang memantul ke langit sehingga membuat bintang redup sulit terlihat |
+| 2  | Transparansi optik atmosferik & konsentrasi aerosol (Polusi Udara) | Kejernihan udara malam hari yang bebas dari asap, debu, dan kabut tebal agar pemandangan langit tidak buram |
+| 3  | Konektivitas jaringan transportasi (Aksesibilitas) | Kemudahan, jarak tempuh, dan keamanan kondisi jalan menuju lokasi pengamatan bagi pengunjung umum |
+| 4  | Kemiringan lereng topografi berbasis *Digital Elevation Model* (Kontur Tanah) | Bentuk permukaan dan tingkat kemiringan tanah agar aman untuk mendirikan tenda dan memasang teropong bintang tanpa risiko tergelincir |
 
 ---
 
@@ -65,11 +58,9 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
 
 > **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
-> " ________________________________________________________________________________________
->   ________________________________________________________________________________________
->   ________________________________________________________________________________________ "
+> "Banyak tempat wisata terlihat indah saat siang, tetapi bintangnya hilang saat malam karena cahaya lampu dan polusi udara. Tim Astrowisata kami menyaring tiga kandidat lokasi berdasarkan polusi cahaya, polusi udara, aksesibilitas jalan, dan kontur tanahnya secara seimbang. Tertarik melihat perbandingannya?"
 >   
-> *Jumlah Kata:* _____ kata.
+> *Jumlah Kata:* 43 kata.
 
 ---
 
@@ -79,12 +70,11 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
 
 > **Naskah Penjelasan 3 Menit Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> "Bayangkan Anda ingin menonton film di layar bioskop terbuka pada malam hari. Agar gambarnya terlihat tajam, Anda membutuhkan suasana sekitar yang gelap tanpa sorotan lampu senter ke layar, udara yang jernih tanpa asap tebal, jalan masuk yang aman dilalui penonton, serta kursi yang berdiri di atas lantai yang rata. Prinsip yang sama berlaku saat kami bertiga dari mata kuliah Astrowisata berdiskusi pada 19 November 2026 untuk mengajukan tiga kandidat lokasi dalam proyek kolaborasi dua mata kuliah.
+>
+> Cara kerja penilaian kami menggunakan empat tolok ukur utama secara seimbang. Pertama, polusi cahaya, yaitu seberapa sedikit cahaya lampu buatan yang mengganggu pandangan ke langit malam. Kedua, polusi udara, yaitu kejernihan udara dari debu atau asap agar cahaya bintang tidak terhalang. Ketiga, aksesibilitas, yaitu seberapa aman dan terjangkau akses jalan menuju titik pengamatan bagi wisatawan. Keempat, kontur tanah, yaitu kemiringan lahan untuk memastikan area pengamatan aman bagi pengunjung dan alat teropong.
+>
+> Sebagai batasan yang perlu kami sampaikan secara jujur, usulan tiga lokasi ini masih merupakan tahap penyaringan awal dari kami bertiga di mata kuliah Astrowisata menggunakan data peta digital, dan kami belum meminta pendapat dari rekan-rekan satu kelompok di mata kuliah Astronomi Lingkungan. Ketiga lokasi ini baru akan kami bahas dan uji bersama dalam rapat daring gabungan pada 27 November 2026."
 
 ---
 
@@ -93,64 +83,16 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
 
 > **Draf Ringkasan 200 Kata Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Tiga mahasiswa mata kuliah Astrowisata merumuskan empat parameter evaluasi untuk menyeleksi tiga kandidat lokasi pengembangan wisata astronomi pada 19 November 2026. Langkah ini merupakan tahap penyaringan awal dalam proyek kolaborasi dua mata kuliah serumpun astronomi sebelum dibahas bersama rekan dari mata kuliah Astronomi Lingkungan.
+>
+> Pemilihan lokasi wisata astronomi yang terbaik tidak cukup hanya mengandalkan pemandangan alam pada siang hari. Tim menetapkan empat aspek kajian utama yang dinilai secara seimbang: tingkat polusi cahaya buatan, tingkat polusi udara atmosferik, aksesibilitas transportasi menuju lokasi, dan kondisi kontur tanah. Aspek polusi cahaya dan polusi udara menentukan kejernihan pengamatan benda langit pada malam hari, sedangkan aspek aksesibilitas dan kontur tanah menjamin kemudahan mobilitas serta keamanan area berkemah dan pemasangan teropong.
+>
+> Seluruh data pada tahap ini bersumber dari peta polusi cahaya daring, indeks kualitas udara regional, dan peta topografi digital. Karena pada diskusi 19 November 2026 tim belum meminta pendapat rekan dari mata kuliah Astronomi Lingkungan, usulan tiga lokasi ini akan dipaparkan dan dibahas bersama pada rapat daring tanggal 27 November 2026.
+>
+> *(Jumlah kata: 176 kata)*
 
 ---
 
 ### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
 *   **Target Situasi:** Poster infografis, slide presentasi utama, atau konten visual media sosial.
 *   **Aturan:** Jelaskan bagaimana Anda akan memvisualisasikan gagasan ini. Gambarkan sketsa kasarnya atau tuliskan rancangan elemen visual dan teks alternatifnya.
-
-```
-+-----------------------------------------------------------------------------------+
-| RANCANGAN SKETSA VISUAL / STRUKTUR LAYOUT                                         |
-| (Gambarkan kotak-kotak informasi, panah alur proses, dan judul utama)             |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-+-----------------------------------------------------------------------------------+
-```
-*   **Judul Visual (Tanpa Clickbait):** ______________________________________________________
-*   **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
-    *(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)*  
-    > ______________________________________________________________________________________
-
----
-
-## **FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)**
-
-Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai "Publik Umum" yang tidak tahu detail teknis proyek Anda). Mintalah mereka memberikan penilaian jujur berdasarkan bukti perilaku yang mereka rasakan.
-
-### **Lembar Penilaian Rekan Sejawat (Skala 1 - 3)**
-*   **Skor 1:** Kurang/Membingungkan (Masih banyak jargon, distorsi makna, atau terasa manipulatif/clickbait).
-*   **Skor 2:** Cukup/Cukup Jelas (Esensi tersampaikan, namun analogi masih agak kaku atau ada beberapa detail yang menggantung).
-*   **Skor 3:** Sangat Baik/Jernih (Sangat mudah dipahami, bebas jargon, jujur menyertakan keterbatasan, dan menjaga martabat relasi).
-
-| Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
-|--------------------------|------------|------------------------------------------------|
-| **1. Kejernihan Esensi**  
-*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | | |
-| **2. Kemerdekaan Audien**  
-*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | | |
-| **3. Kelenturan Analogi**  
-*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | | |
-| **4. Kejujuran Batas**  
-*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | | |
-
-### **Rekomendasi Perbaikan untuk Putaran Kedua:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________

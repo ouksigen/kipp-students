@@ -13,18 +13,18 @@ Lembar kerja ini dirancang untuk memastikan bahwa integrasi Kecerdasan Buatan (A
 
 Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
 
--   **Nama Pengguna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
--   **Nama Pribadi (Target):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+-   **Nama Pengguna:** Staf Desainer GCORP (Divisi Bisnis UKM GAMAIS ITB)
+-   **Nama Pribadi (Target):** Ketua Event GCORP (Pemberi Tugas & Peninjau Akhir) serta Calon Pembeli pada Halaman Web GCORP
 -   **Domain Komunikasi (Source 1.9):** (Pilih salah satu)
     -   \[ \] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
     -   \[ \] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
-    -   \[ \] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+    -   \[x\] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
     -   \[ \] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
     -   \[ \] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
 -   **Analisis Tiga Lapis Komunikasi:**
-    -   **Pribadi (Dignity & History):** Siapa target Anda sebagai manusia yang bernilai? Apa sejarah relasi atau janji sebelumnya (Source 3.5) yang harus tetap dihormati?
-    -   **Kepribadian (Trends):** Apa kecenderungan target (misal: analitis, ekspresif, atau reflektif) yang perlu Anda pertimbangkan dalam nada pesan?
-    -   **Peran Naratif Anda:** Tentukan peran Anda dalam situasi ini (misal: sebagai pemimpin tim yang tegas namun adil, atau sahabat yang mendengarkan tanpa menghakimi). _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
+    -   **Pribadi (Dignity & History):** Ketua Event adalah rekan satu organisasi yang membutuhkan bantuan tugas desain tambahan mendadak (poster sampul untuk web dan desain *display* untuk setiap produk yang dijual) pada 29 November 2026 pukul 19.00–21.00 WIB. Komitmen janji selesai dalam 2 jam (pukul 19.00–21.00 WIB) harus ditepati sebagai wujud tanggung jawab profesional antarrekan kerja.
+    -   **Kepribadian (Trends):** Ketua Event mengutamakan ketepatan waktu penyelesaian, kejelasan tampilan produk di halaman web, dan akurasi informasi harga.
+    -   **Peran Naratif Anda:** Sebagai staf desainer yang mengerjakan hampir seluruh aset secara manual, bertanggung jawab penuh atas ketepatan ejaan teks dan tata letak, serta memenuhi janji waktu 2 jam (19.00–21.00 WIB) tanpa mengeluhkan tugas mendadak tersebut. *Tanggung jawab peran ini tidak dapat didelegasikan kepada AI.*
 
 * * *
 
@@ -34,9 +34,9 @@ Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan 
 
 | Warna/Tingkat Risiko | Kriteria/Konteks Situasi | Tindakan Eskalasi/Mitigasi |
 | --- | --- | --- |
-| Hijau (Risiko Rendah) | Tugas teknis, perbaikan tata bahasa, pengolahan format, atau simulasi ide awal yang bersifat administratif. | AI dapat digunakan secara luas. Wajib melakukan pemeriksaan mandiri terhadap hasil keluaran sebelum digunakan. |
-| Kuning (Risiko Sedang) | Komunikasi yang melibatkan interpretasi nilai, data sensitif, atau penyusunan draf pesan penting dalam domain profesional. | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada (Source E.6). |
-| Merah (Risiko Tinggi) | Permintaan maaf, konflik personal, keputusan nilai/etis, penilaian karakter manusia, atau situasi dengan risiko relasi yang tinggi. | DILARANG menggunakan AI dalam pengambilan keputusan atau penyusunan pesan. Komunikasi harus dilakukan secara manual dan autentik oleh manusia (Source E.4). |
+| Hijau (Risiko Rendah) | Peningkatan resolusi (*scale-up*) aset gambar desain lama yang buram karena tautan sumber Canva maupun Figma-nya tidak ditemukan, di tengah batas waktu pengerjaan 2 jam (19.00–21.00 WIB). | AI digunakan secara terbatas hanya sebagai alat *scale-up* kualitas piksel ilustrasi/latar, disertai pemeriksaan visual langsung oleh desainer. |
+| Kuning (Risiko Sedang) | Penyusunan bagian teks huruf, nama produk, varian, dan nominal harga pada poster sampul web serta desain *display* tiap produk. | AI **tidak** diandalkan untuk merender teks huruf karena AI sering keliru pada tipografi desain grafis; seluruh teks huruf ditulis ulang dan diverifikasi secara manual oleh desainer serta ditinjau Ketua Event. |
+| Merah (Risiko Tinggi) | Kesepakatan kesanggupan tenggat waktu 2 jam (19.00–21.00 WIB) dengan Ketua Event, penyampaian progres kerja, dan persetujuan akhir kelayakan publikasi desain. | DILARANG menggunakan AI. Seluruh negosiasi tenggat 2 jam dan peninjauan akhir dilakukan secara langsung dan autentik antara saya dan Ketua Event. |
 
 * * *
 
@@ -44,24 +44,24 @@ Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan 
 
 Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.
 
--   **Memori Relasi & Shared History:** Sebutkan poin-poin penting dari sejarah relasi atau janji sebelumnya (Source 14.12) yang tidak diketahui AI namun harus tetap tercermin dalam pesan.
+-   **Memori Relasi & Shared History:** Tugas desain tambahan pada 29 November 2026 sebelumnya tidak dibahas oleh Ketua Event, namun saya menyetujuinya karena jumlah desain kecil dan berjanji menyelesaikannya dalam waktu 2 jam (pukul 19.00–21.00 WIB). Selain itu, terdapat aset desain lama yang tautan Canva/Figma-nya sudah hilang sehingga hanya tersedia versi gambar buram yang perlu diselamatkan kualitasnya.
 -   **Tujuan Transisi (TAIDA):** Perubahan keadaan apa yang diinginkan?
-    -   **Target:** Siapa person spesifik yang dihadapi?
-    -   **Attention:** Apakah masalah/peluang ini sudah dibuat relevan bagi mereka?
-    -   **Interest:** Apakah solusi yang ditawarkan sudah tampak layak/feasibel?
-    -   **Desire:** Apakah mereka sudah melihat manfaat atau nilai nyata bagi mereka?
-    -   **Action:** Apakah sudah ada kesepakatan langkah nyata yang jelas?
+    -   **Target:** Ketua Event GCORP (sebagai peninjau internal) dan calon pembeli di halaman web penjualan GCORP (sebagai pembaca eksternal).
+    -   **Attention:** Menyajikan poster sampul web yang tajam, tidak buram, dan terstruktur agar pengunjung mengenali katalog resmi GCORP.
+    -   **Interest:** Menampilkan desain *display* untuk setiap produk yang dijual dengan tata letak manual yang bersih dan mudah dibaca.
+    -   **Desire:** Membangun kepercayaan calon pembeli melalui teks huruf yang jelas dan informasi harga yang akurat tanpa cacat visual.
+    -   **Action:** Ketua Event menyetujui seluruh hasil desain sebelum pukul 21.00 WIB untuk segera diunggah ke web.
 -   **Peran AI (Pilih satu - Source 14.7):**
     -   \[ \] Cermin (Refleksi diri) | \[ \] Pelatih (Latihan respons) | \[ \] Penerjemah (Alih ragam bahasa)
-    -   \[ \] Kopilot (Penyusun draf) | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
--   **Data Minimum:** Informasi apa yang diberikan ke AI? _(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7)._
+    -   \[x\] Kopilot (Penyusun draf) *(Dibatasi khusus sebagai kopilot teknis peningkatan resolusi/scale-up aset gambar buram)* | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
+-   **Data Minimum:** Informasi yang dimasukkan ke AI dibatasi hanya pada satu file gambar aset visual lama yang sudah bersifat publik untuk ditingkatkan resolusinya (*scale-up*). *Data daftar harga internal, kontak panitia, nomor rekening organisasi, dan percakapan koordinasi dilarang dimasukkan ke dalam AI.*
 -   **Kewenangan Keterlibatan AI:**
-    -   \[ \] Hanya membantu struktur/kerangka berpikir.
+    -   \[x\] Hanya membantu struktur/kerangka berpikir *(Dibatasi pada pemulihan ketajaman piksel aset lama yang buram, sedangkan seluruh tata letak poster sampul web, desain display tiap produk, dan teks huruf dikerjakan manual)*.
     -   \[ \] Memperluas kosakata/repertoar bahasa.
     -   \[ \] Menyusun draf sintesis pesan secara utuh.
--   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14)._
--   **Mitigasi Risiko:** Langkah spesifik untuk memverifikasi halusinasi data atau bias AI.
--   **Tinjauan Manusia:** Mekanisme validasi akhir (misal: pembacaan ulang dengan empati) sebelum pesan dikirim.
+-   **Larangan (Prohibitions):** AI dilarang digunakan untuk menghasilkan draf desain utuh dari nol, dan hasil teks huruf dari proses *scale-up* AI dilarang langsung dipakai tanpa ditulis ulang secara manual karena AI sering menghasilkan kesalahan bentuk huruf pada desain grafis. *Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab pemenuhan janji 2 jam (19.00–21.00 WIB) tetap berada pada saya.*
+-   **Mitigasi Risiko:** Menghapus seluruh bagian teks huruf pada gambar hasil *scale-up* AI, mengetik ulang seluruh tulisan menggunakan *font* asli secara manual, menyusun desain *display* produk secara manual, serta melakukan verifikasi akhir bersama Ketua Event sebelum batas waktu 2 jam berakhir pada pukul 21.00 WIB.
+-   **Tinjauan Manusia:** Melakukan pengecekan ketajaman gambar dan akurasi setiap huruf secara mandiri pada pukul 20.48 WIB, lalu menyerahkan hasil desain kepada Ketua Event untuk ditinjau dan disetujui sebelum pukul 21.00 WIB.
 
 * * *
 
@@ -69,10 +69,10 @@ Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk 
 
 Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinteraksi dengan AI:
 
--   **Gunakan AI sebagai cermin reflektif (Source 2.12), bukan sebagai hakim karakter.** Jangan meminta AI menentukan identitas atau "siapa sebenarnya" seseorang.
--   **Gunakan AI untuk memperluas repertoar, bukan menggantikan suara autentik.** AI membantu Anda menemukan alternatif pilihan bahasa, namun Anda yang memilih mana yang paling mewakili martabat Anda.
--   **Fokus pada Penciptaan Nilai.** Instruksikan AI untuk mencari solusi yang menguntungkan kedua pihak, bukan strategi untuk memenangkan argumen secara sepihak.
--   **Jangan mendelegasikan empati.** AI bisa mensimulasikan kata-kata empati, namun kehadiran batiniah hanya bisa diberikan oleh Anda sebagai manusia.
+-   **Gunakan AI sebagai cermin reflektif (Source 2.12), bukan sebagai hakim karakter.** Saya tidak menggunakan AI untuk menghakimi permintaan mendadak Ketua Event, melainkan fokus mencari solusi teknis tercepat agar janji 2 jam (19.00–21.00 WIB) terpenuhi.
+-   **Gunakan AI untuk memperluas repertoar, bukan menggantikan suara autentik.** AI hanya dipakai sebagai alat bantu teknis untuk menajamkan kembali aset lama yang kehilangan tautan Canva/Figma, sedangkan sentuhan desain manual dan identitas visual tetap saya kerjakan sendiri.
+-   **Fokus pada Penciptaan Nilai.** Pemanfaatan *scale-up* AI bertujuan menyelamatkan kualitas visual agar tetap layak dipandang calon pembeli di web, bukan mencari jalan pintas yang mengorbankan akurasi teks.
+-   **Jangan mendelegasikan empati.** Kesediaan menerima tugas desain tambahan dan komitmen menyelesaikannya dalam 2 jam (19.00–21.00 WIB) disampaikan secara langsung dengan sikap kooperatif dan bertanggung jawab.
 
 * * *
 
@@ -80,11 +80,11 @@ Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinterak
 
 Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
 
--   \[ \] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
--   \[ \] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
--   \[ \] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
--   \[ \] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
--   \[ \] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+-   \[x\] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
+-   \[x\] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
+-   \[x\] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
+-   \[x\] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
+-   \[x\] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
 
 * * *
 
@@ -92,4 +92,4 @@ Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
 
 Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:
 
-_"Draf pesan ini disusun dengan bantuan AI sebagai \[Sebutkan Peran AI, misal: pelatih/penerjemah\], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada \[Nama Pengguna\]."_
+_"Hampir seluruh poster sampul web dan desain display produk GCORP ini dikerjakan secara manual oleh Staf Desainer GCORP. AI digunakan secara terbatas hanya sebagai kopilot teknis untuk meningkatkan resolusi (scale-up) satu aset gambar lama yang buram karena tautan Canva maupun Figma aslinya tidak ditemukan, sementara perbaikan kesalahan teks huruf, penyusunan tata letak manual, ketepatan janji waktu 2 jam (19.00–21.00 WIB), dan tanggung jawab sepenuhnya berada pada Staf Desainer GCORP bersama persetujuan Ketua Event GCORP."_
