@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -24,4 +24,122 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Person, character, dan performance plan
+
+Saya berkumpul bersama dua rekan satu kelompok (Mitra A dan Mitra B) dari total lima anggota kelompok tugas besar mata kuliah *Object-Oriented Programming* (OOP) berbahasa Java pada 29 November 2026 siang pukul 12.00–14.00 WIB, sementara dua anggota lainnya (Mitra C dan Mitra D) berhalangan hadir. Tenggat pengumpulan tugas besar tersisa 6 hari (kurang dari satu pekan), sedangkan progres kode program kelompok masih sangat sedikit.
+
+- **Character:** Rekan sejawat dan fasilitator teknis koordinasi arsitektur program; bukan ketua tunggal yang berhak memaksakan pembagian kerja tanpa transparansi kepada anggota yang tidak hadir.
+- **Initial states (TAIDA):** Saya berada pada keadaan *Interest* (sadar tenggat mendesak dan membutuhkan kesepakatan struktur); Mitra A berada pada keadaan *Desire* (mendorong pembuatan kerangka `interface` lebih dulu oleh tiga anggota yang hadir); Mitra B berada pada keadaan *Attention* (khawatir waktu habis untuk perancangan sebelum pengodean fitur); serta Mitra C dan Mitra D berada pada keadaan *Target* (mengetahui tenggat kurang dari sepekan, tetapi belum terpapar pembagian struktur `interface`).
+- **Objective:** Menyepakati pembagian pengerjaan program awal berbasis `interface` Java di antara tiga anggota yang hadir agar kelima anggota dapat menulis kelas implementasi secara paralel tanpa benturan struktur, sekaligus menyampaikan informasi dan ruang konfirmasi secara terbuka ke grup percakapan kelompok.
+- **Plan:** Memetakan kondisi progres dan tenggat, menggali pertimbangan teknis pembuatan `interface` dari usulan Mitra A, menyepakati pembagian paket `interface` beserta batas waktunya, dan menyusun pesan pengumuman yang transparan bagi Mitra C dan Mitra D di grup percakapan.
+
+## Evidence dan decisive adaptation
+
+Pada awal pertemuan siang itu, progres repositori kelompok baru mencakup kerangka proyek dasar dan belum memiliki kontrak antarmodul. Saya sempat berpikir untuk langsung membagi lima fitur akhir kepada lima anggota agar semua orang segera menulis kode implementasi dan mengejar tenggat kurang dari sepekan.
+
+> **Mitra A:** “Kalau kita langsung bagi fitur ke lima orang tanpa menyepakati struktur awalnya, nanti saat digabung pasti banyak *error* karena nama *method* dan tipe parameternya berbeda-beda. Bagaimana kalau kita bertiga yang hadir sekarang membagi tugas membuat program awal berupa `interface`-nya dulu?”  
+> **Mitra B:** “Saya setuju strukturnya harus jelas, tetapi tenggat kita tinggal enam hari. Kalau membuat kerangka `interface` memakan waktu terlalu lama, kapan kita mengerjakan logika fitur masing-masing?”  
+> **Saya:** “Masukan keduanya sangat masuk akal. Saya menahan usulan langsung membagi fitur akhir tadi. Supaya tidak memakan waktu lama, kerangka `interface` yang kita bertiga kerjakan siang ini kita batasi hanya pada definisi kontrak *method signature* inti tanpa logika detail, selesai pukul 14.00 WIB, lalu langsung kita bagikan ke grup percakapan agar Mitra C dan Mitra D paham strukturnya dan bisa memberi masukan sebelum mulai mengoding bagian mereka.”
+
+Respons Mitra A dan kekhawatiran Mitra B menghasilkan **decisive adaptation**: kami menggeser urutan kerja dari pengodean fitur paralel menjadi penyusunan kontrak `interface` Java secara terstruktur oleh tiga anggota hadir dalam pertemuan siang tersebut (pukul 12.00–14.00 WIB), disertai transparansi penuh kepada dua anggota yang absen.
+
+## Outcome
+
+**Agreement:**
+- Tiga anggota yang hadir menyepakati pembagian pembuatan tiga kelompok `interface` Java utama mulai pukul 12.20 WIB hingga selesai pada 29 November 2026 pukul 14.00 WIB: saya menyusun kontrak `interface` manajemen data dan *state* utama, Mitra A menyusun kontrak `interface` logika mekanisme inti, dan Mitra B menyusun kontrak `interface` antarmuka pengguna dan input/output.
+- Seluruh berkas `interface` diunggah ke cabang pengembangan (*branch*) repositori kelompok dan ringkasan struktur beserta pembagiannya dikirimkan ke grup percakapan kelompok pada pukul 14.05 WIB agar seluruh lima anggota memahaminya.
+
+**Specific disagreement (dissent) yang dicatat:**
+- Mitra B mencatat keberatan apabila terjadi perubahan tanda tangan fungsi (*method signature*) secara sepihak setelah pukul 14.00 WIB tanpa pemberitahuan di grup percakapan, karena dapat merusak kompilasi kode anggota lain. Aturan ini disepakati: setiap perubahan pada berkas `interface` wajib diumumkan terlebih dahulu di grup percakapan kelompok.
+
+**Relationship outcome:**
+- Ketiga anggota yang hadir langsung mulai mengerjakan bagian `interface` masing-masing dengan arah yang terukur, sementara Mitra C dan Mitra D memperoleh kejelasan struktur arsitektur tanpa merasa dilangkahi karena dilibatkan melalui informasi terbuka di grup percakapan.
+
+## Observer feedback dan replay
+
+Rekan pengamat (Mitra A) menilai bahwa pengambilan keputusan dan pembagian kontrak `interface` berjalan efektif, tetapi mengkritisi draf pertama pesan pengumuman yang saya siapkan untuk grup percakapan karena berbunyi: *"Kami bertiga sudah menetapkan struktur interface kelompok, silakan kalian berdua langsung menyesuaikan kode dengan file ini."* Kalimat tersebut dinilai terkesan menutup ruang diskusi bagi dua anggota yang berhalangan hadir.
+
+Pada **replay**, saya mengubah pesan pengumuman di grup percakapan menjadi: *"Halo teman-teman, karena tenggat tugas besar OOP tinggal enam hari, tadi siang kami bertiga yang sempat berkumpul mulai menyusun program awal berupa kontrak `interface` Java agar pengerjaan kita berlima terstruktur dan tidak saling bertabrakan saat digabung. Berkas `interface` sudah diunggah ke repositori; silakan dicek dan sampaikan jika ada penyesuaian sebelum kita bagi implementasi kelas untuk berlima."*
+
+## AI critique dan reflection
+
+Pada pertemuan perancangan `interface` OOP tanggal 29 November 2026 pukul 12.00–14.00 WIB, kami tidak menggunakan AI dalam diskusi maupun penulisan kode karena seluruh struktur program harus dirancang dan dipahami secara mandiri oleh anggota kelompok. AI (Gemini) hanya digunakan setelahnya untuk membantu penyusunan portofolio ini agar kronologi kejadian, pemetaan *state* TAIDA, dan bukti adaptasi tertulis secara sistematis serta bebas dari kalimat ambigu.
+
+Saat membantu penyusunan portofolio ini, AI sempat menyarankan penambahan contoh potongan kode `interface` Java dan skenario pengecekan kode menggunakan AI saat rapat; saran tersebut **ditolak** karena tidak terjadi pada pertemuan nyata serta berisiko mengaburkan fakta bahwa perancangan teknis dilakukan sepenuhnya oleh manusia. Refleksi utama dari kinerja terpadu ini adalah bahwa dalam kerja tim teknis yang dikejar tenggat waktu, kecepatan tanpa struktur hanya menghasilkan masalah integrasi di akhir, sedangkan keputusan teknis oleh sebagian anggota yang hadir hanya sah secara relasional apabila dikomunikasikan secara transparan dan tetap membuka ruang partisipasi bagi anggota yang belum hadir.
+
+## Konteks performance
+
+**Tanggal dan setting:** 29 November 2026 siang pukul 12.00–14.00 WIB (diskusi perancangan pada pukul 12.00–12.20 WIB dan pengerjaan awal program `interface` pada pukul 12.20–14.00 WIB), pertemuan diskusi kelompok tugas besar mata kuliah *Object-Oriented Programming* (OOP) berbahasa Java.
+
+**Persons dan relationship:** Saya bersama Mitra A dan Mitra B (3 anggota yang hadir), serta Mitra C dan Mitra D (2 anggota yang berhalangan hadir). Kelimanya merupakan rekan satu kelompok tugas besar OOP dengan hak dan tanggung jawab akademik yang setara.
+
+**Objective dan initial state:**
+- **Objective:** Menyepakati struktur program awal menggunakan `interface` Java di tengah tenggat waktu yang tersisa kurang dari satu pekan dan progres kelompok yang masih minimal, membagi pengerjaan `interface` kepada tiga anggota yang hadir, serta membagikan informasi tersebut secara jelas ke grup percakapan kelompok.
+- **Initial State:** Progres tugas besar OOP masih sangat sedikit padahal tenggat tinggal enam hari; tiga dari lima anggota berkumpul pada pukul 12.00 WIB dan membutuhkan kesepakatan arsitektur awal agar pengerjaan paralel oleh lima anggota tidak menimbulkan konflik kode.
+
+## Evidence
+
+::: {.evidence-block}
+### Transkrip Diskusi Perancangan Interface OOP & Pesan Grup Kelompok (29 November 2026, 12.00–14.00 WIB)
+
+- **Saya (Pukul 12.05 WIB):** "Teman-teman, siang ini kita bertiga hadir sementara Mitra C dan Mitra D berhalangan. Tenggat tugas besar OOP Java kita sudah tinggal enam hari, tidak sampai sepekan lagi, sedangkan progres kode kita masih sangat sedikit. Sebelum kita berlima mengerjakan bagian program masing-masing, kita harus menyepakati strukturnya dulu supaya tidak bentrok saat digabung."
+- **Mitra A:** "Setuju. Kalau kita langsung menulis kelas fitur masing-masing tanpa struktur yang disepakati, nanti nama *method* dan parameter antarbagian pasti tidak cocok. Saya usul kita bertiga yang hadir hari ini membagi tugas membuat program awal berupa `interface`-nya terlebih dahulu, supaya saat nanti dikerjakan berlima programnya terstruktur dan tidak asal."
+- **Mitra B:** "Secara konsep saya setuju pakai `interface` dulu. Tetapi karena tenggatnya tinggal enam hari, saya khawatir kalau penyusunan struktur ini terlalu lama malah menyita waktu pengodean fitur."
+- **Saya:** "Supaya tetap cepat dan terukur, kita batasi pengerjaan siang ini hanya pada pembuatan file `interface` beserta *method signature* intinya saja, tanpa menulis isi logika implementasi. Kita bagi tiga bagian sekarang: saya membuat `interface` pengelolaan data dan *state*, Mitra A membuat `interface` mekanisme logika utama, dan Mitra B membuat `interface` tampilan dan interaksi input. Targetnya pukul 14.00 WIB sudah selesai dan terunggah ke repositori."
+- **Mitra A:** "Pembagian tiga bagian itu pas. Jangan lupa hasilnya langsung kita bagikan ke grup percakapan kelompok supaya Mitra C dan Mitra D juga paham struktur `interface`-nya sebelum mereka mulai mengerjakan bagian mereka."
+- **Saya:** "Siap, pukul 14.05 WIB setelah semua `interface` naik ke repositori, saya akan kirimkan ringkasan struktur dan pembagiannya ke grup percakapan sekaligus meminta konfirmasi dari Mitra C dan Mitra D. Sepakat kita mulai kerjakan sekarang?"
+- **Mitra A & Mitra B:** "Sepakat, ayo langsung kita kerjakan."
+- **Pesan Grup Percakapan Kelompok (Pukul 14.05 WIB — Replay):** "Halo semua, berhubung tenggat tugas besar OOP tinggal enam hari, tadi siang aku, Mitra A, dan Mitra B yang sempat berkumpul sudah menyusun dan mengunggah program awal berupa kontrak `interface` Java ke repositori agar saat kita berlima mengerjakan bagian masing-masing strukturnya tetap rapi dan tidak saling bertabrakan. Silakan dicek file `interface`-nya dan kabari jika ada penyesuaian sebelum kita bagi tugas implementasi kelas untuk berlima."
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Menghargai inisiatif Mitra A, menampung kekhawatiran waktu dari Mitra B, serta menjaga hak informasi dan partisipasi Mitra C dan Mitra D yang tidak hadir di pertemuan siang tersebut. |
+| **Objective & state** | Mengubah situasi panik menjelang tenggat (< 1 pekan dengan progres minim) menjadi langkah teknis terurut dari keadaan *Target/Attention* menuju *Action* bersama. |
+| **Repertoire & language** | Menggunakan bahasa koordinasi yang presisi (*method signature*, tenggat pukul 14.00 WIB, pembagian tiga paket `interface`) dan menyunting pesan grup agar inklusif. |
+| **Response & adaptation** | Menahan dorongan awal untuk langsung membagi fitur akhir, mengadopsi usulan `interface` dari Mitra A, serta membatasi lingkup pengerjaan siang itu agar kekhawatiran Mitra B terjawab. |
+| **Agreement/action** | Ketiga anggota hadir menyepakati pembagian kerja `interface`, langsung mengerjakannya pada pukul 12.20–14.00 WIB, dan membagikan informasinya ke grup percakapan pada pukul 14.05 WIB. |
+| **Relationship outcome** | Kerja sama tim meningkat karena keputusan yang diambil oleh tiga anggota hadir tetap menghormati dua anggota yang absen melalui komunikasi terbuka di grup percakapan. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Gemini digunakan secara terbatas hanya untuk membantu penyusunan portofolio ini—khususnya merapikan struktur narasi, memastikan kelengkapan indikator refleksi *capstone*, dan memeriksa kejelasan bahasa agar bebas dari kata-kata ambigu.
+- **Prompt penting:**
+  > "Bantu susun catatan pertemuan kelompok tugas besar OOP Java tanggal 29 November 2026 pukul 12.00–14.00 WIB (3 hadir dari 5 anggota) ke dalam struktur portofolio Capstone Minggu 15 tanpa menggunakan kata-kata ambigu, serta pastikan semua bagian evidence wajib terpenuhi."
+- **Bagian output yang diubah/ditolak:** AI sempat mengusulkan penambahan potongan kode `interface` Java contoh serta skenario bahwa AI dipakai untuk mengecek *method signature* saat rapat. Bagian tersebut **ditolak** karena tidak sesuai dengan kejadian nyata dan peran AI dalam tugas ini murni sebatas membantu penyusunan dokumen portofolio.
+- **Pemeriksaan accuracy, privacy, dan authority:** Kronologi pertemuan tanggal 29 November 2026 siang pukul 12.00–14.00 WIB (tiga dari lima anggota hadir, tenggat tugas besar OOP kurang dari sepekan dengan progres sedikit, usulan Mitra A membagi pengerjaan program awal `interface`, pembagian informasi ke grup percakapan, langsung mulai mengerjakan, serta penggunaan AI hanya untuk membantu penyusunan portofolio) ditulis sesuai fakta tanpa mencantumkan nama asli rekan kelompok.
+- **Apa yang tetap dipelajari sebagai manusia:** Dalam rekayasa perangkat lunak berkelompok di bawah tekanan tenggat waktu, menyepakati kontrak `interface` secara langsung bersama rekan tim dan menjaga transparansi komunikasi kepada seluruh anggota kelompok jauh lebih menentukan keberhasilan daripada terburu-buru menulis kode secara terpisah.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+> *"Untung pesan ke grup percakapannya diubah jadi mengajak mengecek struktur interface bersama, bukan terkesan memerintah. Jadi dua teman yang berhalangan hadir tetap nyaman dan langsung paham bagian mana yang harus mereka lanjutkan."*
+
+**Adaptation/replay:**
+Mengubah kalimat pengumuman di grup percakapan dari nada instruktif sepihak menjadi ajakan kolaboratif yang menjelaskan alasan teknis penyusunan `interface` dan membuka ruang masukan.
+
+**Next practice:**
+Melakukan sinkronisasi singkat selama 15 menit setiap malam di grup percakapan kelompok selama enam hari tersisa hingga tenggat pengumpulan tugas besar OOP agar setiap perubahan pada kelas implementasi tetap selaras dengan kontrak `interface` awal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan peran tiga anggota hadir dan dua anggota absen secara setara tanpa mengabaikan hak informasi anggota yang tidak hadir. |
+| **Objective & State** | 4 | Mengelola urgensi tenggat kurang dari satu pekan dengan menyelaraskan *state* TAIDA kelompok menuju penyusunan kontrak `interface` Java. |
+| **Repertoire, Language & AI** | 4 | Melakukan *replay* perbaikan nada pesan grup percakapan, mengunci spesifikasi teknis `interface` secara manual, dan membatasi peran AI hanya untuk penyusunan portofolio. |
+| **Response & Adaptation** | 4 | Mengadopsi usulan Mitra A untuk membuat `interface` terlebih dahulu dan membatasi lingkupnya hingga pukul 14.00 WIB sesuai kekhawatiran Mitra B. |
+| **Agreement, Action & Relationship** | 3 | Menyepakati pembagian tiga paket `interface`, langsung mengerjakannya bersama pada pukul 12.20–14.00 WIB, dan menjaga soliditas lima anggota melalui unggahan informasi di grup. |
+
+**Total:** 19 / 20 - Lanjut
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

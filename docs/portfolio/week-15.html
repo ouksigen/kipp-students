@@ -278,8 +278,16 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#person-character-dan-performance-plan" id="toc-person-character-dan-performance-plan" class="nav-link" data-scroll-target="#person-character-dan-performance-plan">Person, character, dan performance plan</a></li>
+  <li><a href="#evidence-dan-decisive-adaptation" id="toc-evidence-dan-decisive-adaptation" class="nav-link" data-scroll-target="#evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</a></li>
+  <li><a href="#outcome" id="toc-outcome" class="nav-link" data-scroll-target="#outcome">Outcome</a></li>
+  <li><a href="#observer-feedback-dan-replay" id="toc-observer-feedback-dan-replay" class="nav-link" data-scroll-target="#observer-feedback-dan-replay">Observer feedback dan replay</a></li>
+  <li><a href="#ai-critique-dan-reflection" id="toc-ai-critique-dan-reflection" class="nav-link" data-scroll-target="#ai-critique-dan-reflection">AI critique dan reflection</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a>
+  <ul class="collapse">
+  <li><a href="#transkrip-diskusi-perancangan-interface-oop-pesan-grup-kelompok-29-november-2026-12.0014.00-wib" id="toc-transkrip-diskusi-perancangan-interface-oop-pesan-grup-kelompok-29-november-2026-12.0014.00-wib" class="nav-link" data-scroll-target="#transkrip-diskusi-perancangan-interface-oop-pesan-grup-kelompok-29-november-2026-12.0014.00-wib">Transkrip Diskusi Perancangan Interface OOP &amp; Pesan Grup Kelompok (29 November 2026, 12.00–14.00 WIB)</a></li>
+  </ul></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
@@ -347,21 +355,71 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
+<section id="person-character-dan-performance-plan" class="level2">
+<h2 class="anchored" data-anchor-id="person-character-dan-performance-plan">Person, character, dan performance plan</h2>
+<p>Saya berkumpul bersama dua rekan satu kelompok (Mitra A dan Mitra B) dari total lima anggota kelompok tugas besar mata kuliah <em>Object-Oriented Programming</em> (OOP) berbahasa Java pada 29 November 2026 siang pukul 12.00–14.00 WIB, sementara dua anggota lainnya (Mitra C dan Mitra D) berhalangan hadir. Tenggat pengumpulan tugas besar tersisa 6 hari (kurang dari satu pekan), sedangkan progres kode program kelompok masih sangat sedikit.</p>
+<ul>
+<li><strong>Character:</strong> Rekan sejawat dan fasilitator teknis koordinasi arsitektur program; bukan ketua tunggal yang berhak memaksakan pembagian kerja tanpa transparansi kepada anggota yang tidak hadir.</li>
+<li><strong>Initial states (TAIDA):</strong> Saya berada pada keadaan <em>Interest</em> (sadar tenggat mendesak dan membutuhkan kesepakatan struktur); Mitra A berada pada keadaan <em>Desire</em> (mendorong pembuatan kerangka <code>interface</code> lebih dulu oleh tiga anggota yang hadir); Mitra B berada pada keadaan <em>Attention</em> (khawatir waktu habis untuk perancangan sebelum pengodean fitur); serta Mitra C dan Mitra D berada pada keadaan <em>Target</em> (mengetahui tenggat kurang dari sepekan, tetapi belum terpapar pembagian struktur <code>interface</code>).</li>
+<li><strong>Objective:</strong> Menyepakati pembagian pengerjaan program awal berbasis <code>interface</code> Java di antara tiga anggota yang hadir agar kelima anggota dapat menulis kelas implementasi secara paralel tanpa benturan struktur, sekaligus menyampaikan informasi dan ruang konfirmasi secara terbuka ke grup percakapan kelompok.</li>
+<li><strong>Plan:</strong> Memetakan kondisi progres dan tenggat, menggali pertimbangan teknis pembuatan <code>interface</code> dari usulan Mitra A, menyepakati pembagian paket <code>interface</code> beserta batas waktunya, dan menyusun pesan pengumuman yang transparan bagi Mitra C dan Mitra D di grup percakapan.</li>
+</ul>
+</section>
+<section id="evidence-dan-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</h2>
+<p>Pada awal pertemuan siang itu, progres repositori kelompok baru mencakup kerangka proyek dasar dan belum memiliki kontrak antarmodul. Saya sempat berpikir untuk langsung membagi lima fitur akhir kepada lima anggota agar semua orang segera menulis kode implementasi dan mengejar tenggat kurang dari sepekan.</p>
+<blockquote class="blockquote">
+<p><strong>Mitra A:</strong> “Kalau kita langsung bagi fitur ke lima orang tanpa menyepakati struktur awalnya, nanti saat digabung pasti banyak <em>error</em> karena nama <em>method</em> dan tipe parameternya berbeda-beda. Bagaimana kalau kita bertiga yang hadir sekarang membagi tugas membuat program awal berupa <code>interface</code>-nya dulu?”<br>
+<strong>Mitra B:</strong> “Saya setuju strukturnya harus jelas, tetapi tenggat kita tinggal enam hari. Kalau membuat kerangka <code>interface</code> memakan waktu terlalu lama, kapan kita mengerjakan logika fitur masing-masing?”<br>
+<strong>Saya:</strong> “Masukan keduanya sangat masuk akal. Saya menahan usulan langsung membagi fitur akhir tadi. Supaya tidak memakan waktu lama, kerangka <code>interface</code> yang kita bertiga kerjakan siang ini kita batasi hanya pada definisi kontrak <em>method signature</em> inti tanpa logika detail, selesai pukul 14.00 WIB, lalu langsung kita bagikan ke grup percakapan agar Mitra C dan Mitra D paham strukturnya dan bisa memberi masukan sebelum mulai mengoding bagian mereka.”</p>
+</blockquote>
+<p>Respons Mitra A dan kekhawatiran Mitra B menghasilkan <strong>decisive adaptation</strong>: kami menggeser urutan kerja dari pengodean fitur paralel menjadi penyusunan kontrak <code>interface</code> Java secara terstruktur oleh tiga anggota hadir dalam pertemuan siang tersebut (pukul 12.00–14.00 WIB), disertai transparansi penuh kepada dua anggota yang absen.</p>
+</section>
+<section id="outcome" class="level2">
+<h2 class="anchored" data-anchor-id="outcome">Outcome</h2>
+<p><strong>Agreement:</strong> - Tiga anggota yang hadir menyepakati pembagian pembuatan tiga kelompok <code>interface</code> Java utama mulai pukul 12.20 WIB hingga selesai pada 29 November 2026 pukul 14.00 WIB: saya menyusun kontrak <code>interface</code> manajemen data dan <em>state</em> utama, Mitra A menyusun kontrak <code>interface</code> logika mekanisme inti, dan Mitra B menyusun kontrak <code>interface</code> antarmuka pengguna dan input/output. - Seluruh berkas <code>interface</code> diunggah ke cabang pengembangan (<em>branch</em>) repositori kelompok dan ringkasan struktur beserta pembagiannya dikirimkan ke grup percakapan kelompok pada pukul 14.05 WIB agar seluruh lima anggota memahaminya.</p>
+<p><strong>Specific disagreement (dissent) yang dicatat:</strong> - Mitra B mencatat keberatan apabila terjadi perubahan tanda tangan fungsi (<em>method signature</em>) secara sepihak setelah pukul 14.00 WIB tanpa pemberitahuan di grup percakapan, karena dapat merusak kompilasi kode anggota lain. Aturan ini disepakati: setiap perubahan pada berkas <code>interface</code> wajib diumumkan terlebih dahulu di grup percakapan kelompok.</p>
+<p><strong>Relationship outcome:</strong> - Ketiga anggota yang hadir langsung mulai mengerjakan bagian <code>interface</code> masing-masing dengan arah yang terukur, sementara Mitra C dan Mitra D memperoleh kejelasan struktur arsitektur tanpa merasa dilangkahi karena dilibatkan melalui informasi terbuka di grup percakapan.</p>
+</section>
+<section id="observer-feedback-dan-replay" class="level2">
+<h2 class="anchored" data-anchor-id="observer-feedback-dan-replay">Observer feedback dan replay</h2>
+<p>Rekan pengamat (Mitra A) menilai bahwa pengambilan keputusan dan pembagian kontrak <code>interface</code> berjalan efektif, tetapi mengkritisi draf pertama pesan pengumuman yang saya siapkan untuk grup percakapan karena berbunyi: <em>“Kami bertiga sudah menetapkan struktur interface kelompok, silakan kalian berdua langsung menyesuaikan kode dengan file ini.”</em> Kalimat tersebut dinilai terkesan menutup ruang diskusi bagi dua anggota yang berhalangan hadir.</p>
+<p>Pada <strong>replay</strong>, saya mengubah pesan pengumuman di grup percakapan menjadi: <em>“Halo teman-teman, karena tenggat tugas besar OOP tinggal enam hari, tadi siang kami bertiga yang sempat berkumpul mulai menyusun program awal berupa kontrak <code>interface</code> Java agar pengerjaan kita berlima terstruktur dan tidak saling bertabrakan saat digabung. Berkas <code>interface</code> sudah diunggah ke repositori; silakan dicek dan sampaikan jika ada penyesuaian sebelum kita bagi implementasi kelas untuk berlima.”</em></p>
+</section>
+<section id="ai-critique-dan-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="ai-critique-dan-reflection">AI critique dan reflection</h2>
+<p>Pada pertemuan perancangan <code>interface</code> OOP tanggal 29 November 2026 pukul 12.00–14.00 WIB, kami tidak menggunakan AI dalam diskusi maupun penulisan kode karena seluruh struktur program harus dirancang dan dipahami secara mandiri oleh anggota kelompok. AI (Gemini) hanya digunakan setelahnya untuk membantu penyusunan portofolio ini agar kronologi kejadian, pemetaan <em>state</em> TAIDA, dan bukti adaptasi tertulis secara sistematis serta bebas dari kalimat ambigu.</p>
+<p>Saat membantu penyusunan portofolio ini, AI sempat menyarankan penambahan contoh potongan kode <code>interface</code> Java dan skenario pengecekan kode menggunakan AI saat rapat; saran tersebut <strong>ditolak</strong> karena tidak terjadi pada pertemuan nyata serta berisiko mengaburkan fakta bahwa perancangan teknis dilakukan sepenuhnya oleh manusia. Refleksi utama dari kinerja terpadu ini adalah bahwa dalam kerja tim teknis yang dikejar tenggat waktu, kecepatan tanpa struktur hanya menghasilkan masalah integrasi di akhir, sedangkan keputusan teknis oleh sebagian anggota yang hadir hanya sah secara relasional apabila dikomunikasikan secara transparan dan tetap membuka ruang partisipasi bagi anggota yang belum hadir.</p>
+</section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 29 November 2026 siang pukul 12.00–14.00 WIB (diskusi perancangan pada pukul 12.00–12.20 WIB dan pengerjaan awal program <code>interface</code> pada pukul 12.20–14.00 WIB), pertemuan diskusi kelompok tugas besar mata kuliah <em>Object-Oriented Programming</em> (OOP) berbahasa Java.</p>
+<p><strong>Persons dan relationship:</strong> Saya bersama Mitra A dan Mitra B (3 anggota yang hadir), serta Mitra C dan Mitra D (2 anggota yang berhalangan hadir). Kelimanya merupakan rekan satu kelompok tugas besar OOP dengan hak dan tanggung jawab akademik yang setara.</p>
+<p><strong>Objective dan initial state:</strong> - <strong>Objective:</strong> Menyepakati struktur program awal menggunakan <code>interface</code> Java di tengah tenggat waktu yang tersisa kurang dari satu pekan dan progres kelompok yang masih minimal, membagi pengerjaan <code>interface</code> kepada tiga anggota yang hadir, serta membagikan informasi tersebut secara jelas ke grup percakapan kelompok. - <strong>Initial State:</strong> Progres tugas besar OOP masih sangat sedikit padahal tenggat tinggal enam hari; tiga dari lima anggota berkumpul pada pukul 12.00 WIB dan membutuhkan kesepakatan arsitektur awal agar pengerjaan paralel oleh lima anggota tidak menimbulkan konflik kode.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
+<section id="transkrip-diskusi-perancangan-interface-oop-pesan-grup-kelompok-29-november-2026-12.0014.00-wib" class="level3 evidence-block">
+<h3 class="anchored" data-anchor-id="transkrip-diskusi-perancangan-interface-oop-pesan-grup-kelompok-29-november-2026-12.0014.00-wib">Transkrip Diskusi Perancangan Interface OOP &amp; Pesan Grup Kelompok (29 November 2026, 12.00–14.00 WIB)</h3>
+<ul>
+<li><strong>Saya (Pukul 12.05 WIB):</strong> “Teman-teman, siang ini kita bertiga hadir sementara Mitra C dan Mitra D berhalangan. Tenggat tugas besar OOP Java kita sudah tinggal enam hari, tidak sampai sepekan lagi, sedangkan progres kode kita masih sangat sedikit. Sebelum kita berlima mengerjakan bagian program masing-masing, kita harus menyepakati strukturnya dulu supaya tidak bentrok saat digabung.”</li>
+<li><strong>Mitra A:</strong> “Setuju. Kalau kita langsung menulis kelas fitur masing-masing tanpa struktur yang disepakati, nanti nama <em>method</em> dan parameter antarbagian pasti tidak cocok. Saya usul kita bertiga yang hadir hari ini membagi tugas membuat program awal berupa <code>interface</code>-nya terlebih dahulu, supaya saat nanti dikerjakan berlima programnya terstruktur dan tidak asal.”</li>
+<li><strong>Mitra B:</strong> “Secara konsep saya setuju pakai <code>interface</code> dulu. Tetapi karena tenggatnya tinggal enam hari, saya khawatir kalau penyusunan struktur ini terlalu lama malah menyita waktu pengodean fitur.”</li>
+<li><strong>Saya:</strong> “Supaya tetap cepat dan terukur, kita batasi pengerjaan siang ini hanya pada pembuatan file <code>interface</code> beserta <em>method signature</em> intinya saja, tanpa menulis isi logika implementasi. Kita bagi tiga bagian sekarang: saya membuat <code>interface</code> pengelolaan data dan <em>state</em>, Mitra A membuat <code>interface</code> mekanisme logika utama, dan Mitra B membuat <code>interface</code> tampilan dan interaksi input. Targetnya pukul 14.00 WIB sudah selesai dan terunggah ke repositori.”</li>
+<li><strong>Mitra A:</strong> “Pembagian tiga bagian itu pas. Jangan lupa hasilnya langsung kita bagikan ke grup percakapan kelompok supaya Mitra C dan Mitra D juga paham struktur <code>interface</code>-nya sebelum mereka mulai mengerjakan bagian mereka.”</li>
+<li><strong>Saya:</strong> “Siap, pukul 14.05 WIB setelah semua <code>interface</code> naik ke repositori, saya akan kirimkan ringkasan struktur dan pembagiannya ke grup percakapan sekaligus meminta konfirmasi dari Mitra C dan Mitra D. Sepakat kita mulai kerjakan sekarang?”</li>
+<li><strong>Mitra A &amp; Mitra B:</strong> “Sepakat, ayo langsung kita kerjakan.”</li>
+<li><strong>Pesan Grup Percakapan Kelompok (Pukul 14.05 WIB — Replay):</strong> “Halo semua, berhubung tenggat tugas besar OOP tinggal enam hari, tadi siang aku, Mitra A, dan Mitra B yang sempat berkumpul sudah menyusun dan mengunggah program awal berupa kontrak <code>interface</code> Java ke repositori agar saat kita berlima mengerjakan bagian masing-masing strukturnya tetap rapi dan tidak saling bertabrakan. Silakan dicek file <code>interface</code>-nya dan kabari jika ada penyesuaian sebelum kita bagi tugas implementasi kelas untuk berlima.”</li>
+</ul>
+</section>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -370,52 +428,56 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Person &amp; character</strong></td>
+<td>Menghargai inisiatif Mitra A, menampung kekhawatiran waktu dari Mitra B, serta menjaga hak informasi dan partisipasi Mitra C dan Mitra D yang tidak hadir di pertemuan siang tersebut.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Objective &amp; state</strong></td>
+<td>Mengubah situasi panik menjelang tenggat (&lt; 1 pekan dengan progres minim) menjadi langkah teknis terurut dari keadaan <em>Target/Attention</em> menuju <em>Action</em> bersama.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Repertoire &amp; language</strong></td>
+<td>Menggunakan bahasa koordinasi yang presisi (<em>method signature</em>, tenggat pukul 14.00 WIB, pembagian tiga paket <code>interface</code>) dan menyunting pesan grup agar inklusif.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Response &amp; adaptation</strong></td>
+<td>Menahan dorongan awal untuk langsung membagi fitur akhir, mengadopsi usulan <code>interface</code> dari Mitra A, serta membatasi lingkup pengerjaan siang itu agar kekhawatiran Mitra B terjawab.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Agreement/action</strong></td>
+<td>Ketiga anggota hadir menyepakati pembagian kerja <code>interface</code>, langsung mengerjakannya pada pukul 12.20–14.00 WIB, dan membagikan informasinya ke grup percakapan pada pukul 14.05 WIB.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Relationship outcome</strong></td>
+<td>Kerja sama tim meningkat karena keputusan yang diambil oleh tiga anggota hadir tetap menghormati dua anggota yang absen melalui komunikasi terbuka di grup percakapan.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran AI:</strong> Gemini digunakan secara terbatas hanya untuk membantu penyusunan portofolio ini—khususnya merapikan struktur narasi, memastikan kelengkapan indikator refleksi <em>capstone</em>, dan memeriksa kejelasan bahasa agar bebas dari kata-kata ambigu.</li>
+<li><strong>Prompt penting:</strong> &gt; “Bantu susun catatan pertemuan kelompok tugas besar OOP Java tanggal 29 November 2026 pukul 12.00–14.00 WIB (3 hadir dari 5 anggota) ke dalam struktur portofolio Capstone Minggu 15 tanpa menggunakan kata-kata ambigu, serta pastikan semua bagian evidence wajib terpenuhi.”</li>
+<li><strong>Bagian output yang diubah/ditolak:</strong> AI sempat mengusulkan penambahan potongan kode <code>interface</code> Java contoh serta skenario bahwa AI dipakai untuk mengecek <em>method signature</em> saat rapat. Bagian tersebut <strong>ditolak</strong> karena tidak sesuai dengan kejadian nyata dan peran AI dalam tugas ini murni sebatas membantu penyusunan dokumen portofolio.</li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Kronologi pertemuan tanggal 29 November 2026 siang pukul 12.00–14.00 WIB (tiga dari lima anggota hadir, tenggat tugas besar OOP kurang dari sepekan dengan progres sedikit, usulan Mitra A membagi pengerjaan program awal <code>interface</code>, pembagian informasi ke grup percakapan, langsung mulai mengerjakan, serta penggunaan AI hanya untuk membantu penyusunan portofolio) ditulis sesuai fakta tanpa mencantumkan nama asli rekan kelompok.</li>
+<li><strong>Apa yang tetap dipelajari sebagai manusia:</strong> Dalam rekayasa perangkat lunak berkelompok di bawah tekanan tenggat waktu, menyepakati kontrak <code>interface</code> secara langsung bersama rekan tim dan menjaga transparansi komunikasi kepada seluruh anggota kelompok jauh lebih menentukan keberhasilan daripada terburu-buru menulis kode secara terpisah.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> &gt; <em>“Untung pesan ke grup percakapannya diubah jadi mengajak mengecek struktur interface bersama, bukan terkesan memerintah. Jadi dua teman yang berhalangan hadir tetap nyaman dan langsung paham bagian mana yang harus mereka lanjutkan.”</em></p>
+<p><strong>Adaptation/replay:</strong> Mengubah kalimat pengumuman di grup percakapan dari nada instruktif sepihak menjadi ajakan kolaboratif yang menjelaskan alasan teknis penyusunan <code>interface</code> dan membuka ruang masukan.</p>
+<p><strong>Next practice:</strong> Melakukan sinkronisasi singkat selama 15 menit setiap malam di grup percakapan kelompok selama enam hari tersisa hingga tenggat pengumpulan tugas besar OOP agar setiap perubahan pada kelas implementasi tetap selaras dengan kontrak <code>interface</code> awal.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -425,33 +487,33 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan peran tiga anggota hadir dan dua anggota absen secara setara tanpa mengabaikan hak informasi anggota yang tidak hadir.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengelola urgensi tenggat kurang dari satu pekan dengan menyelaraskan <em>state</em> TAIDA kelompok menuju penyusunan kontrak <code>interface</code> Java.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">4</td>
+<td>Melakukan <em>replay</em> perbaikan nada pesan grup percakapan, mengunci spesifikasi teknis <code>interface</code> secara manual, dan membatasi peran AI hanya untuk penyusunan portofolio.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Mengadopsi usulan Mitra A untuk membuat <code>interface</code> terlebih dahulu dan membatasi lingkupnya hingga pukul 14.00 WIB sesuai kekhawatiran Mitra B.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">3</td>
+<td>Menyepakati pembagian tiga paket <code>interface</code>, langsung mengerjakannya bersama pada pukul 12.20–14.00 WIB, dan menjaga soliditas lima anggota melalui unggahan informasi di grup.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 19 / 20 - Lanjut</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
