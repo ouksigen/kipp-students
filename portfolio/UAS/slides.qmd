@@ -1,0 +1,105 @@
+---
+title: "Dari Salin-Tempel ke Nalar Terverifikasi: Mengatasi Problem Akademik Penulisan Berbantuan AI dengan Siklus PUDAL"
+subtitle: "Promosi Artefak Learning Path LP-03 (AI for Academic Writing) dalam KIPP Triune Academic Commons"
+author: "Rijal Kholis Al-Ausath (18225047 — Ketua Tim 06)"
+date: "2026-12-07"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+---
+
+## Slide 1 — Problem Akademik & Target Kompetensi `LP-03`
+
+- Draf AI mulus menyembunyikan 9 kesalahan & sitasi fiktif (`C-W01`).
+- Problem akademik: kelancaran bahasa disamakan dengan kualitas penalaran ilmiah.
+- Target `LP-03`: tulisan 800–1.500 kata terverifikasi DOI & jujur.
+
+```{mermaid}
+flowchart LR
+  A["Kondisi Saat Ini: Copy-Paste Draf AI"] --> B["Kesenjangan: 9 Cacat & Sitasi Fiktif (C-W01)"]
+  B --> C["Target LP-03: Tulisan Terverifikasi & Jujur"]
+```
+
+::: {.notes}
+Selamat pagi. Melalui Learning Path 03 atau LP-03, saya berfokus mengatasi problem akademik dalam penulisan ilmiah berbantuan AI. Kelancaran bahasa AI sering menyembunyikan sitasi fiktif dan klaim kosong, seperti sembilan kesalahan yang tercatat pada studi kasus C-W01. Akar masalahnya adalah kekeliruan menyamakan kelancaran teks dengan kualitas penalaran ilmiah. Karena itu, target LP-03 adalah membekali mahasiswa menyusun tulisan 800 hingga 1.500 kata yang setiap klaimnya terlacak DOI primer dan peran AI-nya dinyatakan secara jujur.
+:::
+
+---
+
+## Slide 2 — Mengapa Cara Biasa Gagal vs *Triune Intelligence*
+
+- *Prompt* instan memutus proses berpikir tesis dan kerangka mandiri.
+- AI sembarangan memicu halusinasi sitasi dan menghilangkan kepemilikan karya.
+- Disiplin urutan `K → S → P` mengunci kendali manusia.
+
+```{mermaid}
+flowchart TD
+  Start["Topik Tugas Kuliah"] --> Bad["Jalur AI Sembarangan: Prompt Draf Utuh"]
+  Bad --> Risk["Gagal: Sitasi Fiktif & Hilang Kepemilikan"]
+  Start --> Good["Jalur Triune Intelligence: K -> S -> P"]
+  Good --> Safe["Berhasil: Nalar Teruji & DOI Terverifikasi"]
+```
+
+::: {.notes}
+Mengapa penggunaan AI secara sembarangan selalu gagal secara akademik? Ketika mahasiswa langsung meminta draf utuh lewat prompt instan, proses merumuskan tesis dan menguji bukti terputus, halusinasi sitasi muncul, dan kepemilikan intelektual hilang. Sebaliknya, pendekatan Triune Intelligence pada LP-03 mengunci disiplin urutan Knowledge ke Skills lalu ke AI Prompts, sehingga kecerdasan manusia bekerja lebih dulu sebelum AI dilibatkan.
+:::
+
+---
+
+## Slide 3 — Mekanisme Siklus PUDAL dalam `LP-03`
+
+- Lima tahap PUDAL merangkai 7 artefak Tema 03 secara runtut.
+- Manusia menyusun tesis dan draf mandiri sebelum meminta kritik AI.
+- AI terbatas sebagai penanya (`P-W01`) dan pengkritik (`P-W02`) sesuai rubrik.
+- Tahap *Learn* mewajibkan cek DOI, jejak revisi, dan penjelasan lisan.
+
+```{mermaid}
+flowchart LR
+  M1["1. Mahasiswa: C-W01, K-W01/02 & S-W01/02"] --> AI["2. AI Terbatas: P-W01 & P-W02"]
+  AI --> M2["3. Revisi Mandiri & Cek DOI"]
+  M2 --> CI["4. Jejak Perbaikan & Uji Penjelasan Lisan"]
+```
+
+::: {.notes}
+Bagaimana mekanisme kerja LP-03? Dalam lima tahap siklus PUDAL, mahasiswa mengawali langkah dengan mengaudit kesalahan draf AI pada C-W01, mempelajari pola argumen dan etika sitasi di K-W01 dan K-W02, serta menyusun Outline v1 dan draf secara mandiri lewat S-W01 dan S-W02. AI baru masuk pada P-W01 dan P-W02 sebagai penanya dan pengkritik sesuai rubrik, lalu diakhiri verifikasi DOI, tabel jejak perbaikan, dan uji penjelasan ulang lisan.
+:::
+
+---
+
+## Slide 4 — Bukti Validasi Empiris & Transparansi Batasan
+
+- Uji pengguna luar meraih skor **19/20 (`U01`)** dan **18/20 (`U02`)**.
+- Lolos *peer review* Tim 10 dengan keputusan **Approve** (PR #57).
+- Batasan jujur: baru diuji lewat simulasi ringkas 15–45 menit.
+
+```{mermaid}
+flowchart TD
+  Uji["Uji Eksternal: U01 (19/20) & U02 (18/20)"] --> Rev["Peer Review Tim 10: Approved (PR #57)"]
+  Rev --> Gate["Quality Gate: Lulus >= 14 & Anonimitas Penguji"]
+  Gate --> Lim["Batasan Terbuka: Simulasi Ringkas 15-45 Menit"]
+```
+
+::: {.notes}
+Dari sisi bukti dan etika, LP-03 telah diuji oleh dua pengguna eksternal di luar tim penyusun dan memperoleh skor rubrik 19 per 20 pada U01 serta 18 per 20 pada U02, melampaui batas lulus 14. Artefak ini juga telah memperoleh persetujuan Approve dari peer review Tim 10 pada PR 57. Secara etis, identitas penguji disamarkan dan kami mencatat jujur bahwa pengujian baru berupa simulasi ringkas 15 hingga 45 menit, belum menguji penulisan naskah penuh 6 hingga 8 jam.
+:::
+
+---
+
+## Slide 5 — Mulai dalam 15 Menit & Ajakan Kolaborasi
+
+- Buka `LP-03` di portal dan siapkan satu paragraf draf aktif.
+- Jalankan kritik `P-W02` pada kolom `Draf` tanpa menulis ulang.
+- Verifikasi minimal satu sitasi ke DOI/laman resmi di Scholar.
+- Catat jejak revisi dan kirim umpan balik di PR #57.
+
+```{mermaid}
+flowchart LR
+  S1["1. Buka LP-03 di Portal"] --> S2["2. Coba P-W02 pada 1 Paragraf"]
+  S2 --> S3["3. Verifikasi 1 DOI Sumber"]
+  S3 --> S4["4. Kirim Feedback di PR #57"]
+```
+
+::: {.notes}
+Rekan-rekan dapat langsung mencoba LP-03 dalam 15 menit pada tugas kuliah yang sedang dikerjakan: buka LP-03 di portal, tempel satu paragraf buatan sendiri ke kolom Draf pada prompt P-W02 untuk mendeteksi klaim kosong, verifikasi satu tautan DOI di Google Scholar, catat perubahannya di tabel jejak revisi, dan sampaikan umpan balik melalui PR 57. Terima kasih.
+:::

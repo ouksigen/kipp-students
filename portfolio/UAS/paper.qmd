@@ -1,0 +1,103 @@
+---
+title: "Dari Salin-Tempel ke Nalar Terverifikasi: Mengatasi Problem Akademik Penulisan Berbantuan AI dengan Siklus PUDAL"
+subtitle: "Promosi Artefak Learning Path LP-03 (AI for Academic Writing) dalam KIPP Triune Academic Commons"
+author: "Rijal Kholis Al-Ausath (18225047 — Ketua Tim 06)"
+date: "2026-12-07"
+categories: [Tema 03, Learning Path, Academic Writing, TAIDA, Triune Intelligence]
+---
+
+## Abstrak
+
+Kecerdasan artifisial (AI) generatif mampu menyusun paragraf yang tertata rapi dalam hitungan detik, tetapi memicu **problem akademik** yang serius ketika mahasiswa menyamakan kelancaran bahasa AI dengan kualitas penalaran ilmiah—mulai dari klaim mutlak tanpa bukti, lompatan logika, sitasi fiktif, hingga hilangnya kepemilikan intelektual atas karya tulis. Paper ini mempromosikan **Learning Path 03 (`LP-03` — *AI for Academic Writing*)**, sebuah alur belajar terstruktur berbasis siklus **PUDAL** (*Perceive, Understand, Decide, Act, Learn*) dalam ekosistem *KIPP Triune Academic Commons*. Alur ini menerapkan urutan wajib **Knowledge (`K`) → Skills (`S`) → AI Prompts (`P`)** agar mahasiswa merumuskan tesis, kerangka, dan verifikasi sumber primer secara mandiri sebelum melibatkan AI sebagai penanya dan pengkritik. Evaluasi awal melalui studi kasus `C-W01` (9 perbaikan tercatat), simulasi uji dua pengguna eksternal (`U01` dengan skor rubrik **19/20** dan `U02` dengan skor **18/20**), serta *peer review* lintas tim dari Tim 10 pada PR #57 (status **Approve**) menunjukkan bahwa `LP-03` memperkuat struktur argumen sekaligus menjaga akuntabilitas sitasi primer.
+
+**Kata Kunci:** Problem Akademik, Penulisan Ilmiah, Kecerdasan Artifisial Generatif, Siklus PUDAL, TAIDA, *Triune Intelligence*
+
+---
+
+## 1. Pendahuluan
+
+Dalam beberapa semester terakhir, mahasiswa sarjana menghadapi **problem akademik** baru saat mengerjakan tugas esai, makalah, atau tinjauan pustaka dengan bantuan chatbot AI generatif. Di satu sisi, keluaran AI tampak mulus secara tata bahasa. Di sisi lain, kelancaran permukaan tersebut sering menyembunyikan kekeliruan substantif yang fatal. Pada dokumentasi studi kasus `C-W01` di repositori proyek ini (PR #39), audit menyeluruh terhadap satu draf pendek hasil bantuan AI menemukan **sembilan kesalahan** dalam satu naskah, mulai dari klaim mutlak tanpa dukungan data hingga kekeliruan interpretasi rujukan yang mengubah kesimpulan analisis.
+
+Di tengah kondisi tersebut, melarang penggunaan AI sepenuhnya bukanlah langkah yang realistis, sedangkan membiarkan mahasiswa menyalin draf AI tanpa panduan justru mengikis kemampuan bernalar ilmiah. Untuk menjawab kebutuhan tersebut, kami mengembangkan **Learning Path 03 (`LP-03` — *AI for Academic Writing*)** yang ditujukan bagi mahasiswa S1 tahun pertama hingga ketiga. Sasaran kompetensi yang ditetapkan bersifat terukur: setelah menyelesaikan alur belajar ini, peserta mampu **menyusun dan merevisi satu tulisan akademik pendek (±800–1.500 kata) dengan bantuan AI**, di mana setiap klaimnya didukung bukti primer yang dapat ditelusuri melalui DOI atau laman resmi, setiap perubahan terdokumentasi dalam tabel jejak perbaikan, dan peran AI dinyatakan secara jujur.
+
+---
+
+## 2. Konteks Masalah dan Mengapa Cara Biasa Gagal
+
+Akar **problem akademik** dalam penulisan berbantuan AI terletak pada kekeliruan menyamakan **kelancaran bahasa AI** dengan **kualitas penalaran ilmiah**. Ketika mahasiswa memakai cara biasa—yakni memasukkan perintah singkat seperti *"buatkan makalah tentang topik X"* lalu menyunting sedikit kalimat sebelum dikumpulkan—tiga kegagalan utama muncul secara bersamaan:
+
+1. **Terputusnya konstruksi argumen ilmiah (*Klaim–Bukti–Penalaran–Batasan*):** Tulisan akademik menuntut hubungan logis antara klaim yang proporsional, bukti empiris, penalaran, dan batasan studi. Jika AI langsung menyusun draf utuh sejak awal, mahasiswa melewatkan tahap paling mendasar dalam berpikir ilmiah, yakni menurunkan pertanyaan penelitian menjadi tesis yang teruji dan kerangka argumen yang runtut.
+2. **Halusinasi dan distorsi sitasi primer:** Model bahasa generatif memprediksi urutan kata berdasarkan pola statistik, bukan melakukan penelusuran otomatis ke pangkalan data jurnal ilmiah. Akibatnya, AI kerap mencantumkan referensi fiktif atau menempelkan sitasi nyata pada klaim yang bertentangan dengan isi makalah aslinya. Tanpa kebiasaan memverifikasi dokumen sumber melalui DOI atau portal perpustakaan, penulis berisiko menyebarkan informasi keliru.
+3. **Hilangnya kepemilikan intelektual atas karya:** Ketika seluruh draf disusun oleh AI, mahasiswa kesulitan menjelaskan alasan pemilihan struktur maupun dasar pembelaan argumennya saat diuji dosen atau rekan sejawat. Tulisan yang dikumpulkan berhenti menjadi representasi pemahaman penulisnya.
+
+Oleh karena itu, dibutuhkan alur belajar yang tidak sekadar menyediakan kumpulan *prompt* lepas, melainkan mengunci **kapan manusia wajib berpikir mandiri** dan **kapan AI boleh dilibatkan sebagai pengkritik**.
+
+---
+
+## 3. Memperkenalkan Artefak `LP-03` sebagai Solusi, Bukti Validasi, dan Batasan Etika AI
+
+### 3.1 Mekanisme Siklus PUDAL dan Aturan `K → S → P`
+
+Artefak `LP-03` (`learning-paths/03-academic-writing.qmd`) merangkai tujuh artefak Tema 03 ke dalam alur belajar 3 sesi (±6–8 jam untuk naskah utuh) melalui lima tahap siklus **PUDAL**:
+
+* **Perceive (`C-W01`):** Peserta mengawali proses dengan membaca potongan studi kasus `C-W01` yang memperlihatkan sembilan cacat tersembunyi pada draf AI, lalu mencatat satu masalah menulis yang paling sering dialaminya sendiri.
+* **Understand (`K-W01` dan `K-W02`):** Peserta mempelajari struktur karya ilmiah dan pola *Klaim–Bukti–Penalaran–Batasan* (`K-W01`), serta protokol verifikasi sitasi (*Ada–Akurat–Cocok*) dan aturan atribusi AI (`K-W02`).
+* **Decide (`S-W01` dilanjutkan `P-W01`):** Peserta merumuskan pertanyaan penelitian, tesis, dan **Outline v1 secara mandiri tanpa AI** (`S-W01`). Baru setelah Outline v1 selesai, peserta memakai *Academic Outline Coach* (`P-W01`) yang diprogram untuk mengajukan pertanyaan pemandu—bukan menulis kerangka baru—sehingga peserta memutuskan sendiri revisi menuju **Outline v2**.
+* **Act (`S-W02` dilanjutkan `P-W02`):** Peserta menulis draf dan menyunting koherensi paragraf secara mandiri (`S-W02`), kemudian meminta *Critical Writing Reviewer* (`P-W02`) menandai klaim tanpa bukti dan lompatan logika untuk direvisi menjadi **Draf v2**.
+* **Learn (`C-W01` dan `K-W02`):** Peserta memverifikasi sitasi kunci ke DOI atau laman resmi, mengisi **Tabel Jejak Perbaikan**, menyusun **Pernyataan Penggunaan AI (2–4 kalimat)**, dan menjalani uji penjelasan ulang lisan bersama teman tanpa melihat teks draf.
+
+Aturan urutan **`Knowledge (K) → Skills (S) → AI Prompts (P)`** memastikan mahasiswa selalu mencoba sendiri lebih dulu pada tahap `K` dan `S` sebelum meminta umpan balik AI pada tahap `P`.
+
+### 3.2 Bukti Validasi Empiris
+
+Rancangan `LP-03` telah divalidasi melalui empat lapis pengujian terdokumentasi pada [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57):
+
+* **Studi kasus lintas-subtim (`C-W01`, PR #39):** Mendokumentasikan evolusi revisi draf dari `v0.1` ke `v1.0` dengan 9 perbaikan konkret sebagai rujukan templat tabel jejak revisi.
+* **Uji pengguna luar pertama (`U01`, 6 Desember 2026):** Menjalankan simulasi *walkthrough* Sesi 1–3 (±35–45 menit) pada topik keamanan aplikasi Android (APK). Penguji berhasil merevisi klaim mutlak menjadi argumen proporsional, mencocokkan kutipan Felt dkk. (2012) ke makalah asli melalui DOI (`10.1145/2335356.2335360`), menjelaskan ulang argumen utamanya tanpa melihat draf, dan meraih skor rubrik **19/20** (batas lulus ≥ 14). Masukan `U01` ditindaklanjuti dengan menyelaraskan kode label `P-W01`/`P-W02` di tabel PUDAL serta memisahkan kolom wajib (`Draf`) vs opsional pada petunjuk `P-W02`.
+* **Uji komponen pengguna luar kedua (`U02`, Tim 04, 6 Desember 2026):** Menjalankan simulasi Sesi 3 (`P-W02`, ±15 menit) pada topik dampak *scrolling* TikTok dan meraih skor rubrik **18/20** (kriteria *Integritas sumber* bernilai 3 karena paragraf awal belum memakai sitasi ilmiah), serta menyumbang saran penambahan contoh paragraf sebelum–sesudah revisi untuk iterasi berikutnya.
+* **Peer review independen (Tim 10, PR #57):** Setelah penyempurnaan pemisahan skor rubrik sitasi belum diverifikasi (skor 2) vs sitasi fiktif (skor 1) dan penyelarasan durasi simulasi (`commit fed3f89`), Olsen Danilson Sitohang (Tim 10) memberikan keputusan **Approve**.
+
+### 3.3 Batasan dan Etika Penggunaan AI
+
+1. **Cakupan pengujian empiris:** Kedua pengujian (`U01` selama 35–45 menit dan `U02` selama 15 menit) masih berbentuk simulasi ringkas pada potongan kerangka dan paragraf, sehingga belum menguji beban penulisan naskah penuh 800–1.500 kata dari nol (estimasi 6–8 jam).
+2. **Keandalan antar-penilai:** Rubrik penilaian 5–20 pada `LP-03` belum diuji konsistensinya antar-penilai (*inter-rater reliability*).
+3. **Batas kemampuan dan etika AI:** Prompt `P-W01` dan `P-W02` tidak memiliki akses otomatis ke jurnal berbayar (*paywall*) dan tetap berpotensi memberikan kritik yang keliru; verifikasi sumber primer dan keputusan revisi akhir sepenuhnya menjadi tanggung jawab penulis manusia, serta identitas penguji lapangan dijaga anonim (`U01` dan `U02`).
+
+---
+
+## 4. Panduan Mulai Menggunakan Artefak dalam 15–30 Menit
+
+Mahasiswa maupun dosen pengampu dapat langsung menguji `LP-03` dalam **15–30 menit** pada tugas kuliah yang sedang berjalan:
+
+1. **Buka alur belajar dan pilih satu draf aktif (3 menit):** Akses `learning-paths/03-academic-writing.qmd` pada portal *KIPP Triune Academic Commons* dan siapkan satu paragraf argumen buatan sendiri.
+2. **Jalankan kritik `P-W02` tanpa meminta AI menulis ulang (10 menit):** Salin templat *Critical Writing Reviewer* (`P-W02`), isi kolom wajib `Draf` dengan paragraf Anda, lalu jalankan untuk menandai klaim tanpa bukti.
+3. **Verifikasi minimal satu sitasi ke sumber primer (10 menit):** Telusuri satu rujukan pada paragraf tersebut melalui DOI atau Google Scholar dan pastikan klaim Anda selaras dengan temuan makalah aslinya.
+4. **Catat satu baris jejak revisi & beri umpan balik (5 menit):** Dokumentasikan perbaikannya dalam format tabel jejak perbaikan (`Masalah · Cara ditemukan · Perbaikan · Dampak`) dan kirim masukan pengembangan melalui [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57) atau tab *Issues* repositori kelas.
+
+---
+
+## 5. Penutup dan Refleksi *Triune Intelligence*
+
+Integritas akademik di era AI tidak dijaga dengan menjauhi teknologi, melainkan dengan memulihkan sinergi ***Triune Intelligence*** secara proporsional. Pada `LP-03`, **Individual Intelligence (II)** bekerja lebih dulu dalam merumuskan tesis, menyusun Outline v1, dan memverifikasi DOI; **Artificial Intelligence (AI)** berperan terbatas sebagai mitra penanya (`P-W01`) dan pengkritik (`P-W02`); sedangkan **Collective Intelligence (CI)** hadir melalui kolaborasi penyusunan lintas tim (Tim 05 dan Tim 06), *peer review* Tim 10, serta uji penjelasan ulang lisan antar-mahasiswa. Dengan disiplin urutan `K → S → P`, mahasiswa memperoleh bantuan umpan balik yang cepat sekaligus mempertahankan kendali intelektual atas karyanya.
+
+---
+
+## 6. Daftar Pustaka, Catatan Atribusi AI, dan Pemetaan TAIDA
+
+### Daftar Pustaka
+
+* Felt, A. P., Ha, E., Egelman, S., Haney, A., Chin, E., & Wagner, D. (2012). Android Permissions: User Attention, Comprehension, and Behavior. *Proceedings of the Eighth Symposium on Usable Privacy and Security (SOUPS '12)*, ACM, Article 3, 1–14. DOI: <https://doi.org/10.1145/2335356.2335360>
+
+### Catatan Atribusi Penggunaan AI
+
+Paper diseminasi ini ditulis secara individual oleh Rijal Kholis Al-Ausath (Tim 06) untuk mempromosikan artefak `LP-03` yang dikembangkan bersama Grasella (Ketua Tim 05) serta paket artefak anggota Tim 05 dan Tim 06. Dalam penyusunannya, ChatGPT dan Gemini digunakan sebagai penyunting struktur dan redaksi untuk merangkum catatan evaluasi ke dalam kerangka TAIDA. Seluruh data uji (`C-W01` pada PR #39, skor rubrik `U01` 19/20, `U02` 18/20, serta status *Approve* dari Tim 10 pada PR #57), tautan DOI primer, dan batasan studi diperiksa langsung oleh penulis tanpa menggunakan data karangan.
+
+### Tabel Pemetaan Kerangka TAIDA
+
+| Tahap TAIDA | Fokus Komunikasi dalam Paper | Bagian Realisasi |
+| --- | --- | --- |
+| **Target** | Menetapkan sasaran terukur bagi mahasiswa S1 tahun 1–3: satu karya akademik pendek (±800–1.500 kata) dengan klaim terlacak DOI dan atribusi AI jujur. | Bagian 1 (*Pendahuluan*) |
+| **Attention** | Menampilkan fakta empiris dari studi kasus `C-W01` bahwa satu draf AI yang mulus secara bahasa tetap menyimpan 9 kesalahan substantif. | Bagian 1 (*Pendahuluan*) |
+| **Interest** | Menjelaskan akar problem akademik akibat menyamakan kelancaran bahasa AI dengan kualitas penalaran ilmiah serta tiga kegagalan *prompting* instan. | Bagian 2 (*Konteks Masalah*) |
+| **Desire** | Memaparkan mekanisme siklus PUDAL (`K → S → P`), bukti uji pengguna `U01` (**19/20**) dan `U02` (**18/20**), *peer review* Tim 10 (**Approve**), serta batasan etika AI. | Bagian 3 (*Memperkenalkan Artefak*) |
+| **Action** | Menyediakan panduan praktik cepat 15–30 menit dalam empat langkah konkret serta kanal kontribusi umpan balik melalui PR #57. | Bagian 4 (*Panduan Mulai*) |

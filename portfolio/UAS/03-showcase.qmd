@@ -6,21 +6,21 @@ title: "Showcase dan Hasil"
 
 **Tautan artefak/katalog dan bahan atau bukti showcase:**
 
-- [Paper TAIDA (`paper-taida.qmd`)](paper-taida.qmd): Naskah promosi dan evaluasi awal *Learning Path 03* (`LP-03`).
-- [Slide 5 Menit (`slide-5-menit.qmd`)](slide-5-menit.qmd): Lima slide presentasi TAIDA berbasis RevealJS dengan diagram Mermaid dan *speaker notes*.
+- [Paper TAIDA (`paper.qmd`)](paper.qmd): Naskah promosi dan evaluasi awal *Learning Path 03* (`LP-03`) berbasis kerangka TAIDA.
+- [Slide 5 Menit (`slides.qmd`)](slides.qmd): Lima slide presentasi TAIDA berbasis RevealJS dengan diagram Mermaid dan *speaker notes*.
 - **Artefak utama (`LP-03`):** `learning-paths/03-academic-writing.qmd` pada [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57) (status: *Approved* oleh Tim 10).
-- **Artefak pendukung Tema 03:** Paket `K-W01`, `S-W01`, `P-W01`, `C-W01` di [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39); `K-W02` di [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41); serta `S-W02` dan `P-W02` (Tim 06).
+- **Artefak pendukung Tema 03:** Paket `K-W01`, `S-W01`, `P-W01`, `C-W01` di [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39); `K-W02` di [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41); `S-W02` di [PR #42](https://github.com/azral1962/kipp-triune-academic-commons/pull/42); dan `P-W02` di [PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37).
 - **Bukti visual (`bukti/`):** [Overview PR #57](bukti/pr-57-overview.png) · [Peer Review Tim 10](bukti/review-tim-10.png) · [Catatan Uji U01 & Rubrik](bukti/uji-u01-rubrik.png) *(ID `LP-03`, 6 Desember 2026, data penguji disamarkan)*.
 
 ## Alur Penyajian (TAIDA)
 
 | Unsur | Isi | Pembawa |
 |---|---|---|
-| **Target** | Mahasiswa S1 tahun 1–3 menyusun tulisan akademik pendek (±800–1.500 kata) yang klaimnya terlacak DOI dan penggunaan AI-nya jujur. | Rijal (Tim 06) |
-| **Attention** | Draf AI yang mulus secara bahasa ternyata menyimpan 9 kesalahan analisis dan sitasi pada studi kasus `C-W01`. | Grasella (Tim 05) |
-| **Interest** | Kelancaran teks AI berbeda dengan penalaran ilmiah; aturan urutan wajib `K → S → P` mencegah *copy-paste* mentah. | Rijal (Tim 06) |
-| **Desire** | Uji pengguna luar meraih skor rubrik **19/20 (`U01`)** dan **18/20 (`U02`)**, serta lolos *peer review* Tim 10 pada PR #57. | Rijal & Dimas |
-| **Action** | Mulai dalam 15 menit menggunakan kritik `P-W02` pada draf aktif, verifikasi 1 DOI, dan beri umpan balik di PR #57. | Rijal (Tim 06) |
+| **Target** | Mengatasi **problem akademik** penulisan berbantuan AI sehingga mahasiswa S1 tahun 1–3 mampu menyusun tulisan pendek (±800–1.500 kata) yang klaimnya terlacak DOI dan atribusi AI-nya jujur. | Rijal Kholis Al-Ausath (Tim 06) |
+| **Attention** | Draf AI yang terlihat rapi ternyata menyimpan 9 kesalahan analisis dan sitasi tidak akurat pada studi kasus `C-W01` (PR #39). | Rijal Kholis Al-Ausath (Tim 06) |
+| **Interest** | Kelancaran bahasa AI berbeda dengan kualitas penalaran ilmiah; aturan urutan wajib **`K → S → P`** mencegah *prompting* instan dan hilangnya kepemilikan tulisan. | Rijal Kholis Al-Ausath (Tim 06) |
+| **Desire** | Lima tahap siklus **PUDAL** terbukti efektif lewat uji pengguna luar `U01` (**19/20**) dan `U02` (**18/20**) serta lolos *peer review* Tim 10 (**Approve** pada PR #57), dengan transparansi batas simulasi ringkas 15–45 menit. | Rijal Kholis Al-Ausath (Tim 06) |
+| **Action** | Mulai dalam 15 menit pada draf aktif menggunakan kritik `P-W02`, verifikasi 1 DOI di Google Scholar, catat jejak revisi, dan beri umpan balik di PR #57. | Rijal Kholis Al-Ausath (Tim 06) |
 
 **Kebutuhan pengguna → artefak → hasil uji → perubahan → keterbatasan:** Mahasiswa pemula rentan menyalin draf AI beserta sitasi fiktifnya; `LP-03` mengatur alur PUDAL (`K → S → P`) agar AI hanya bertugas bertanya (`P-W01`) dan mengkritik (`P-W02`); uji simulasi `U01` (35–45 menit, skor 19/20) dan `U02` (15 menit, skor 18/20) memicu perbaikan label kode prompt, keterangan kolom wajib/opsional `P-W02`, serta pemisahan kriteria sitasi belum dicek vs fiktif pada rubrik; keterbatasannya, kedua uji masih berupa simulasi ringkas (bukan penulisan naskah penuh 6–8 jam) dan rubrik belum diuji keandalan antar-penilainya.
 

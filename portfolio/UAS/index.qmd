@@ -14,8 +14,8 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 **Karya laporan UAS:**
 
-- [Paper TAIDA](paper-taida.qmd)
-- [Slide 5 menit](slide-5-menit.qmd)
+- [Paper TAIDA](paper.qmd)
+- [Slide 5 menit](slides.qmd)
 
 ## Pemeriksaan submisi
 
