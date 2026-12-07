@@ -1,0 +1,104 @@
+---
+title: "AI for Academic Writing (LP-03)"
+subtitle: "Dari Salin-Tempel ke Nalar Terverifikasi dengan Siklus PUDAL"
+author: "Rijal Kholis Al-Ausath (Tim 06) & Grasella (Tim 05)"
+date: "2026-12-06"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+---
+
+## Slide 1 — Dilema Menulis dengan AI & Target Kompetensi
+
+- Draf AI terlihat rapi secara bahasa, tetapi rentan sitasi fiktif dan klaim kosong.
+- Studi kasus `C-W01` menemukan **9 kesalahan** dalam satu draf singkat hasil AI.
+- **Target `LP-03`:** tulisan 800–1.500 kata terverifikasi DOI dengan atribusi AI jujur.
+
+```{mermaid}
+flowchart LR
+  A["Kondisi Saat Ini: Copy-Paste Draf AI"] --> B["Kesenjangan: Sitasi Fiktif & Klaim Kosong"]
+  B --> C["Target LP-03: Tulisan Terverifikasi & Jujur"]
+```
+
+::: {.notes}
+Mahasiswa sering terjebak antara menyalin mentah draf AI atau menolak AI sepenuhnya. Padahal, kelancaran kalimat AI sering menyembunyikan sitasi fiktif dan klaim tanpa bukti, seperti 9 kesalahan yang ditemukan pada studi kasus C-W01. Melalui LP-03, kami menetapkan target terukur agar mahasiswa S1 tahun 1–3 mampu menghasilkan satu tulisan akademik pendek di mana setiap klaim didukung bukti primer yang terlacak dan peran AI dinyatakan secara jujur.
+:::
+
+---
+
+## Slide 2 — Akar Masalah: AI Sembarangan vs *Triune Intelligence*
+
+- Meminta AI langsung menulis memutus proses perumusan argumen penulis.
+- Tanpa verifikasi sumber primer, halusinasi sitasi merusak integritas akademik.
+- Aturan urutan **`K → S → P`** menjaga kendali berpikir tetap di tangan manusia.
+
+```{mermaid}
+flowchart TD
+  Start["Topik Tugas Kuliah"] --> Bad["Jalur Instan: Prompt ke Draf AI"]
+  Bad --> Risk["Risiko: Halusinasi Sitasi & Plagiarisme"]
+  Start --> Good["Jalur LP-03: Konsep (K) -> Mandiri (S) -> Kritik AI (P)"]
+  Good --> Safe["Hasil: Argumen Teruji & Kepemilikan Utuh"]
+```
+
+::: {.notes}
+Akar masalahnya bukan pada teknologi AI, melainkan kekeliruan menyamakan kelancaran teks dengan kualitas penalaran ilmiah. Jika mahasiswa langsung meminta draf jadi, kemampuan menyusun tesis dan menguji bukti tidak berkembang. Karena itu, LP-03 menerapkan disiplin urutan K ke S ke P: pahami konsep dulu, susun kerangka dan draf secara mandiri, baru libatkan AI sebagai pengkritik.
+:::
+
+---
+
+## Slide 3 — Mekanisme Kerja `LP-03` dalam Siklus PUDAL
+
+- Lima tahap **PUDAL** memadukan 7 artefak (`C-W01`, `K-W01/02`, `S-W01/02`, `P-W01/02`).
+- `P-W01` bertugas mengajukan pertanyaan outline; `P-W02` menandai klaim tanpa bukti.
+- Tahap *Learn* mewajibkan cek DOI, tabel jejak revisi, dan uji penjelasan lisan.
+
+```{mermaid}
+flowchart LR
+  P["Perceive: C-W01"] --> U["Understand: K-W01 & K-W02"]
+  U --> D["Decide: S-W01 + P-W01"]
+  D --> A["Act: S-W02 + P-W02"]
+  A --> L["Learn: Cek DOI & Jejak Revisi"]
+```
+
+::: {.notes}
+Dalam siklus PUDAL, peserta mengawali langkah dengan mengenali kesalahan draf AI lewat C-W01, mempelajari fondasi argumen dan sitasi di K-W01 dan K-W02, lalu menyusun Outline v1 sendiri sebelum diuji oleh Academic Outline Coach (P-W01). Setelah menulis draf, Critical Writing Reviewer (P-W02) menandai celah bukti untuk diperbaiki dan diverifikasi ke sumber aslinya.
+:::
+
+---
+
+## Slide 4 — Bukti Uji Pengguna (`U01` & `U02`) dan *Quality Gate*
+
+- Simulasi uji pengguna luar meraih skor rubrik **19/20 (`U01`)** dan **18/20 (`U02`)**.
+- PR #57 memperoleh persetujuan (**Approve**) dari *peer review* lintas tim (Tim 10).
+- Keterbatasan dicatat jujur: simulasi ringkas belum menguji naskah penuh 6–8 jam.
+
+```{mermaid}
+flowchart TD
+  Test["Uji U01 (19/20) & U02 (18/20)"] --> Fix["Revisi Rubrik & Durasi (fed3f89)"]
+  Fix --> Rev["Peer Review Tim 10: Approved (PR #57)"]
+  Rev --> Gate["Quality Gate: Lulus >= 14 & Etika AI"]
+```
+
+::: {.notes}
+Pada pengujian lapangan terhadap dua pengguna eksternal, peserta berhasil mengubah klaim mutlak menjadi argumen proporsional dan memverifikasi DOI sumber asli dengan skor 19/20 pada U01 dan 18/20 pada U02. Dokumen LP-03 juga telah disempurnakan dari sisi kejelasan rubrik dan batas durasi simulasi, serta memperoleh persetujuan Approve dari peer review Tim 10 pada PR #57.
+:::
+
+---
+
+## Slide 5 — Mulai dalam 15 Menit & Ajakan Kolaborasi
+
+- Buka `LP-03` di portal, siapkan 1 paragraf tugas kuliah, dan jalankan kritik `P-W02`.
+- Periksa minimal satu sitasi ke DOI asli dan catat satu baris jejak perbaikan.
+- Sampaikan masukan atau hasil uji lanjutan melalui PR #57 atau *Issues* repositori.
+
+```{mermaid}
+flowchart LR
+  S1["1. Buka LP-03 di Portal"] --> S2["2. Siapkan 1 Topik / Draf"]
+  S2 --> S3["3. Uji P-W01 / P-W02 & Cek DOI"]
+  S3 --> S4["4. Kirim Umpan Balik di PR #57"]
+```
+
+::: {.notes}
+Rekan-rekan dapat langsung mencoba alur ini dalam 15 menit pada draf tugas mata kuliah yang sedang berjalan: jalankan kritik P-W02 pada satu paragraf utama, verifikasi satu tautan DOI di Google Scholar, dan catat perubahannya di tabel jejak perbaikan. Kami juga mengundang umpan balik lintas tim melalui repositori kelas untuk penyempurnaan contoh pada versi berikutnya.
+:::

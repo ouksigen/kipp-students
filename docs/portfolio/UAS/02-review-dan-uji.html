@@ -268,8 +268,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diperiksa" id="toc-sumber-yang-diperiksa" class="nav-link active" data-scroll-target="#sumber-yang-diperiksa">Sumber yang Diperiksa</a></li>
+  <li><a href="#deklarasi-penggunaan-ai" id="toc-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai">Deklarasi Penggunaan AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +301,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>LP-03</code> (<code>learning-paths/03-academic-writing.qmd</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/57">PR #57</a> · Status dokumen: <code>REVIEWED</code> (telah memperoleh status <strong>Approve</strong> dari reviewer Tim 10 pada 6 Desember 2026; menunggu <em>approval workflow</em> GitHub Actions dan <em>merge</em> koordinator).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -312,22 +313,49 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Review lintas tim — Masuk pada PR #57 (<code>LP-03</code>)</strong></td>
+<td><strong>Reviewer:</strong> Olsen Danilson Sitohang (<code>CPU-61</code>, Tim 10) · <strong>Tanggal:</strong> 6 Desember 2026 · <strong>Keputusan:</strong> <strong>Approve</strong>.<br>Menilai struktur <code>LP-03</code> sudah lengkap dan selaras dengan pedoman proyek (5 indikator kompetensi, pemetaan TAIDA, urutan 7 artefak <code>K-W01</code> s.d. <code>C-W01</code>, verifikasi DOI Felt dkk., 2012, diagram alur PUDAL Mermaid, mekanisme <em>uji penjelasan ulang</em>, serta deklarasi transparansi AI dan anonimitas penguji <code>U01</code>). Sebelumnya, melalui diskusi masukan pratinjau, diidentifikasi empat hal yang perlu diperjelas: (1) pemisahan skor rubrik <em>Integritas sumber</em> antara sitasi belum dicek dan sitasi fiktif, (2) penyelarasan durasi simulasi <code>U01</code> (35–45 menit) terhadap estimasi penuh (6–8 jam), (3) pencantuman penilai skor <code>19/20</code>, dan (4) kejelasan status uji lintas-subtim <code>C-W01</code>.</td>
+<td>Seluruh empat penyempurnaan ditindaklanjuti pada <em>commit</em> <code>fed3f89</code> (<code>fix(LP-03): revisi pada learning path</code>) sebelum penetapan status <code>REVIEWED</code>:<br>1. Memisahkan skor 2 (<em>sitasi belum diverifikasi</em>) dan skor 1 (<em>sitasi fiktif/salah</em>) pada rubrik.<br>2. Menjelaskan <code>U01</code> sebagai <strong>simulasi uji alur (<em>walkthrough</em>) ringkas</strong> (35–45 menit), terpisah dari estimasi naskah penuh (6–8 jam).<br>3. Mencantumkan <strong>tim penyusun (Tim 06)</strong> sebagai penilai skor rubrik dan memperjelas <code>C-W01</code> sebagai <strong>uji lintas-subtim</strong>.</td>
+<td><strong>Reviewer:</strong> Olsen Danilson Sitohang (Tim 10)<br><strong>Revisi:</strong> Rijal Kholis Al-Ausath (<code>ouksigen</code>)<br><strong>Tautan:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/57">PR #57</a></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Review lintas tim — Keluar pada PR #59 (<code>P-V02</code>)</strong></td>
+<td><strong>Reviewer:</strong> Rijal Kholis Al-Ausath (Tim 06) · <strong>Tanggal:</strong> 6 Desember 2026.<br>Meninjau artefak <em>Academic Presentation Coach</em> (<code>05-03-02-p-v02.qmd</code>, Tim 10). Mengonfirmasi kelengkapan YAML, akurasi rujukan Freeman dkk. (2014), pagar anti-halusinasi, serta bukti uji mentah <code>T1–T3</code>. Memberikan 3 catatan perbaikan minor: (1) menghapus placeholder <code>[ISI NOMOR ISSUE...]</code> di deskripsi PR #59, (2) menyamakan nama model uji (<code>Gemini 2.5 Pro</code> vs <code>Gemini Neon</code>), dan (3) melengkapi <code>[TODO]</code> serta mengubah <code>status: draft</code> menjadi <code>reviewed</code>.</td>
+<td>Komentar <em>peer review</em> terstruktur dikirimkan pada tab <em>Files changed</em> PR #59 untuk membantu Tim 10 menyelesaikan tahap finalisasi pra-<em>merge</em>.</td>
+<td><strong>Reviewer:</strong> Rijal Kholis Al-Ausath (Tim 06)<br><strong>Pembuat:</strong> Muhammad Aquilla Arizqy &amp; Olsen Danilson Sitohang (Tim 10)<br><strong>Tautan:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">PR #59</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Review lintas-subtim — Keluar pada PR #39 (<code>C-W01</code>)</strong></td>
+<td><strong>Reviewer:</strong> Rijal Kholis Al-Ausath (Tim 06) · <strong>Tanggal:</strong> Desember 2026.<br>Memeriksa kelengkapan studi kasus <code>C-W01</code> (<em>Revisi draf dengan jejak perbaikan</em> — 9 perbaikan dari <code>v0.1</code> ke <code>v1.0</code>) serta keterkaitannya dengan <code>03-academic-writing.qmd</code>.</td>
+<td>Mengonfirmasi konsistensi 9 catatan revisi dan menyelaraskan format kolom tabel jejak perbaikan (<code>No · Versi · Masalah · Cara ditemukan · Perbaikan · Dampak</code>) antara <code>C-W01</code> dan <code>LP-03</code>.</td>
+<td><strong>Reviewer:</strong> Rijal Kholis Al-Ausath (Tim 06)<br><strong>Pembuat:</strong> Grasella &amp; Tim 05<br><strong>Tautan:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/39">PR #39</a></td>
+</tr>
+<tr class="even">
+<td><strong>Uji pengguna di luar tim (<code>U01</code> &amp; <code>U02</code>)</strong></td>
+<td><strong>Penguji 1 (<code>U01</code> — di luar Tim 05 &amp; 06, 6 Desember 2026):</strong> Menjalankan simulasi <em>walkthrough</em> Sesi 1–3 (<code>S-W01</code>, <code>P-W01</code>, <code>S-W02</code>, <code>P-W02</code>, dan cek DOI <code>K-W02</code>) selama <strong>±35–45 menit</strong> pada topik keamanan aplikasi Android (APK). Memperoleh skor rubrik <strong>19/20</strong> (Struktur 4, Integritas 4, Revisi 3, Penggunaan AI 4, Kepemilikan 4). Memberi masukan agar kode label <code>P-W01</code>/<code>P-W02</code> diselaraskan dan kolom wajib vs opsional di <code>P-W02</code> diperjelas.<br><strong>Penguji 2 (<code>U02</code> — penguji eksternal dari Tim 04, dikoordinasikan Tim 05 &amp; digabungkan ke PR #57 via <em>commit</em> <code>76a7f16</code>):</strong> Menjalankan simulasi Sesi 3 (<code>P-W02</code>) selama <strong>±15 menit</strong> pada topik dampak <em>scrolling</em> TikTok. Memperoleh skor rubrik <strong>18/20</strong> (Struktur 4, Integritas 3 karena paragraf awal belum memakai sumber ilmiah, Revisi 3, Penggunaan AI 4, Kepemilikan 4). Mengusulkan penambahan contoh konkret beda klaim–bukti–penjelasan–batasan dan contoh paragraf sebelum–sesudah revisi.<br><strong>Batas uji:</strong> Kedua uji berupa simulasi ringkas (15–45 menit), belum menguji penulisan naskah penuh 800–1.500 kata dari nol (estimasi 6–8 jam).</td>
+<td>1. Mencantumkan kode <code>P-W01</code> dan <code>P-W02</code> pada tabel siklus PUDAL (<code>commit 4ec91b9</code>).<br>2. Menambahkan keterangan kolom wajib (<code>Draf</code>) vs opsional pada petunjuk <code>P-W02</code>.<br>3. Menggabungkan catatan uji <code>U02</code> ke dalam PR #57 (<code>commit 76a7f16</code>) dan mencatat saran perbaikan contoh untuk iterasi berikutnya.</td>
+<td><strong>Fasilitator &amp; Penilai:</strong> Rijal Kholis Al-Ausath (Tim 06) &amp; Dimas (Tim 05)<br><strong>Penguji:</strong> <code>U01</code> dan <code>U02</code> (anonim, di luar Tim 05 &amp; 06)<br><strong>Tautan:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/57">PR #57</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diperiksa" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-yang-diperiksa">Sumber yang Diperiksa</h3>
+<ul>
+<li><strong>Adrienne Porter Felt, Elizabeth Ha, Serge Egelman, Ariel Haney, Erika Chin, &amp; David Wagner (2012).</strong> <em>Android Permissions: User Attention, Comprehension, and Behavior.</em> Proceedings of the Eighth Symposium on Usable Privacy and Security (SOUPS ’12), ACM. DOI: <code>https://doi.org/10.1145/2335356.2335360</code> — Diverifikasi langsung terhadap klaim dan batasan studi pada keluaran praktik penguji <code>U01</code> serta contoh <code>C-W01</code>.</li>
+<li><strong>Dokumen Pedoman Repositori:</strong> <code>ARTIFACT_REGISTER.csv</code>, <code>CONTRIBUTING.md</code>, dan <code>chapters/07-sop-github-dan-build-lokal.html</code> — Diperiksa untuk memastikan metadata, penamaan <em>branch</em>, format templat PR, dan prosedur validasi sesuai standar kelas.</li>
+</ul>
+</section>
+<section id="deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="deklarasi-penggunaan-ai">Deklarasi Penggunaan AI</h3>
+<ul>
+<li><strong>Alat yang digunakan:</strong> ChatGPT dan Gemini (LLM generatif).</li>
+<li><strong>Tujuan penggunaan:</strong> Membantu merangkum panduan pengujian bagi responden <code>U01</code>, menyusun kerangka tabel siklus PUDAL dan indikator rubrik pada <code>LP-03</code>, serta menyusun draf tinjauan sejawat pada PR #59.</li>
+<li><strong>Keluaran yang dipakai dan ditolak:</strong> Struktur tabel PUDAL dan pemisahan indikator rubrik integritas sumber dipakai setelah disunting; draf teks yang mengklaim pengujian <code>U01</code> setara dengan pengerjaan naskah penuh 6–8 jam ditolak dan direvisi menjadi simulasi ringkas (35–45 menit) agar sesuai dengan fakta lapangan.</li>
+<li><strong>Pemeriksaan manusia dan keterbatasan:</strong> Seluruh tautan berkas relatif (<code>topics/03-academic-writing/...</code>), nomor PR (<code>#39</code>, <code>#41</code>, <code>#57</code>, <code>#59</code>), skor penilaian rubrik <code>U01</code> (<code>19/20</code>) dan <code>U02</code> (<code>18/20</code>), serta verifikasi DOI referensi diperiksa secara manual oleh penulis tanpa memublikasikan data sensitif penguji.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
